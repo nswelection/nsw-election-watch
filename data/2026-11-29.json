@@ -1,0 +1,130 @@
+{
+  "date": "2026-11-29",
+  "nStories": 5,
+  "topLine": "The most consequential NSW story today is local: the Illawarra Mercury reports apartment proposals of up to 11 storeys in Kiama and seven in Gerringong have been given State Significant Development status, shifting the decisions away from council and prompting anger locally. In state politics, the Daily Telegraph reports Premier Chris Minns has warned Labor members about the electoral threat from One Nation, while the Sydney Morning Herald reports confidential Treasury advice on mounting losses at the state-owned Forestry Corporation. The day was otherwise dominated by the Victorian election result, which sits outside NSW but is being read for lessons by both major parties.",
+  "briefing": {
+    "topLine": "The most consequential NSW story today is local: the Illawarra Mercury reports apartment proposals of up to 11 storeys in Kiama and seven in Gerringong have been given State Significant Development status, shifting the decisions away from council and prompting anger locally. In state politics, the Daily Telegraph reports Premier Chris Minns has warned Labor members about the electoral threat from One Nation, while the Sydney Morning Herald reports confidential Treasury advice on mounting losses at the state-owned Forestry Corporation. The day was otherwise dominated by the Victorian election result, which sits outside NSW but is being read for lessons by both major parties.",
+    "localWatch": "Kiama and Gerringong unit proposals now sit in the state planning system under State Significant Development status, with neither project yet approved; the Illawarra Mercury reports anger over how the decision was communicated.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Pick up the phone: anger over Kiama high-rise decision",
+            "summary": "The Illawarra Mercury reports that apartment proposals of up to 11 storeys in Kiama and up to seven storeys in Gerringong have been granted State Significant Development status. The Mercury reports anger over the decision; neither project has been approved.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9399304/kiama-and-gerringong-unit-plans-gain-state-significant-status/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "‘One Nation premier’: Minns issues warning to party faithful",
+            "summary": "The Daily Telegraph reports Premier Chris Minns has warned Labor members about the electoral risk the party faces from One Nation. Only the headline was available for this item.",
+            "tags": [
+              "POLLING"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/one-nation-threat-minns-warns-party-faithful-about-election-risk/news-story/69e16982c685aa7516cafa7dabfed999"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "‘It’s madness’: NSW taxpayers face massive bailout for ‘broken’ native logging industry",
+            "summary": "The Sydney Morning Herald reports that confidential NSW Treasury advice shows losses at the state-owned Forestry Corporation are set to grow substantially. The Herald reports the advice indicates that protecting the forests rather than logging them could instead be worth billions to the state.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "Sydney Morning Herald",
+                "url": "https://www.smh.com.au/politics/nsw/it-s-madness-nsw-taxpayers-face-massive-bailout-for-broken-native-logging-industry-20261129-p61i2j.html"
+              }
+            ]
+          },
+          {
+            "headline": "Minns Labor Government Builds Back Better for Murwillumbah school community",
+            "summary": "The NSW Government says construction has begun on an upgrade at Murwillumbah East Public School, part of its program to rebuild flood-affected schools in the Northern Rivers.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-builds-back-better-for-murwillumbah-school-community"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Swipe Left: Minns keeps Albo at bay",
+            "summary": "The Daily Telegraph's political gossip column reports on Premier Chris Minns keeping his distance from Prime Minister Anthony Albanese. Only the headline was available for this item.",
+            "commentator": "The Daily Telegraph (\"The Sauce\" column)",
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/the-sauce-chris-minns-takes-aim-at-albanese-over-government-spending-and-secret-taxes/news-story/9b4ecb1b04d8bd8195d197e4caf32acd"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Victoria: The Conversation reports the Coalition has won a large majority, ending 12 years of Labor government, while the Greens picked up several inner-city seats and contest opposition status with Labor.",
+        "outlet": "The Conversation",
+        "url": "https://theconversation.com/coalition-wins-thumping-majority-at-victorian-election-as-labor-and-greens-in-contest-for-opposition-status-297265"
+      },
+      {
+        "text": "Victoria: the Illawarra Mercury reports premier-elect Jess Wilson has pledged to represent all voters as Labor assesses its defeat.",
+        "outlet": "Illawarra Mercury",
+        "url": "https://www.illawarramercury.com.au/story/9399825/polls-close-as-fresh-faced-government-tipped-to-win/"
+      },
+      {
+        "text": "Victoria: the South Coast Register reports Pauline Hanson congratulated One Nation on its Victorian election performance, despite the party's leader possibly missing out.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9399780/d-day-for-victorians-as-polls-point-to-fresh-start/"
+      },
+      {
+        "text": "Victoria: the Milton Ulladulla Times reports a former national union leader has said the conduct of ex-CFMEU officials contributed to Labor's defeat.",
+        "outlet": "Milton Ulladulla Times",
+        "url": "https://www.ulladullatimes.com.au/story/9399886/ex-union-boss-says-cfmeu-liable-for-labor-defeat/"
+      },
+      {
+        "text": "Federal: the AFR reports Labor has shed 2.2 million votes over the past year, with Anthony Albanese counselling against panic ahead of the next federal term.",
+        "outlet": "AFR",
+        "url": "https://www.afr.com/life-and-luxury/arts-and-culture/as-labor-s-vote-tumbles-albanese-plans-to-stay-calm-and-carry-on-20261128-p61hhr"
+      },
+      {
+        "text": "Victoria: the ABC has published seat-by-seat maps of the Victorian election results across Melbourne and regional Victoria.",
+        "outlet": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-11-28/victoria-election-results-by-electorate/107436184"
+      }
+    ]
+  }
+}
