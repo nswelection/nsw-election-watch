@@ -1,0 +1,227 @@
+{
+  "date": "2026-11-30",
+  "nStories": 12,
+  "topLine": "The fallout from the Victorian state election continued to dominate NSW political coverage, with the Daily Telegraph, the AFR and news.com.au all reporting that One Nation's surge has unsettled both major parties ahead of the 2027 NSW poll, and Antony Green arguing the Victorian results carry major implications for NSW. On the domestic front, The Australian reports an audit finding the Minns government spent $246 million on dumped IT projects, while the Coalition has floated \"health hotels\" to ease hospital bed block. There was little hard NSW policy news beyond that, and nothing specific to Kiama or the Shoalhaven.",
+  "briefing": {
+    "topLine": "The fallout from the Victorian state election continued to dominate NSW political coverage, with the Daily Telegraph, the AFR and news.com.au all reporting that One Nation's surge has unsettled both major parties ahead of the 2027 NSW poll, and Antony Green arguing the Victorian results carry major implications for NSW. On the domestic front, The Australian reports an audit finding the Minns government spent $246 million on dumped IT projects, while the Coalition has floated \"health hotels\" to ease hospital bed block. There was little hard NSW policy news beyond that, and nothing specific to Kiama or the Shoalhaven.",
+    "localWatch": "No Kiama or South Coast state politics stories surfaced today; the closest regional item is a revised proposal for an eight-storey wing at Wollongong Private Hospital after the planning department knocked back an earlier version.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "We’re not the same, says NSW Labor after Victorian party’s demise",
+            "summary": "The Australian reports NSW Labor is insisting it will not suffer the same fate as its Victorian counterpart following that state's election result. Only the headline and summary line were available.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/nsw-labor-insists-it-wont-suffer-the-same-fate-as-its-southern-counterpart/news-story/5aa1847234e63d720da3b850ea8fff2c"
+              }
+            ]
+          },
+          {
+            "headline": "Coalition plans ‘health hotels’ to fix hospital bed block",
+            "summary": "The Daily Telegraph reports the NSW Coalition has proposed \"health hotels\" as a way of addressing bed block in hospitals. Only the headline was supplied.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/kellie-sloane-promises-health-hotels-to-move-1100-elderly-patients-out-of-hospital/news-story/abc5478a5cee586e230707a14120abe0"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Minns tech crisis: $246m on junked plans",
+            "summary": "The Australian reports that an audit of the NSW government found $246 million was spent on information technology projects that were later dumped. Only the headline was supplied.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/politics/damning-nsw-audit-reveals-minns-government-wasted-246m-on-dumped-it-projects/news-story/1924f6508f9b591aaabc1e38f05ba767"
+              }
+            ]
+          },
+          {
+            "headline": "Minns government under fire for housing violent extremist",
+            "summary": "The Daily Telegraph reports the NSW government is facing criticism over social housing, with calls reported for the state to bar a person it describes as a violent extremist from social housing. Only the headline was supplied and the claims are as reported by the outlet.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/truecrimeaustralia/police-courts-nsw/nsw-urged-to-ban-a-violent-extremist-from-social-housing/news-story/cf053ffc458ae66dfde864b94ad63fb8"
+              }
+            ]
+          },
+          {
+            "headline": "There's another bid to extend Wollongong Private Hospital. This is what's now proposed",
+            "summary": "The Illawarra Mercury reports a revised development proposal for an eight-storey wing at Wollongong Private Hospital, lodged after the planning department rejected an earlier version on height, traffic and parking grounds.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9399232/new-eight-storey-bid-to-expand-wollongong-private-hospital/"
+              }
+            ]
+          },
+          {
+            "headline": "Sea change towns lead fall as housing downturn hits regional NSW",
+            "summary": "The ABC reports that coastal towns including Ballina and Nelson Bay are recording the largest falls in home values across regional NSW, while inland cities are holding their value better. The report does not refer to the Illawarra or South Coast.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-11-29/sea-change-towns-lead-fall-as-housing-downturn-hits-regions/107368920"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Lessons for the NSW Election from Victoria",
+            "commentator": "Antony Green (election analyst)",
+            "summary": "Antony Green writes that, while attention is focused on dissecting the Victorian state election result, one issue arising from those results carries major implications for the next NSW election. The supplied excerpt cuts off before he sets out the detail.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "Antony Green's Election Blog",
+                "url": "https://antonygreen.com.au/lessons-for-the-nsw-election-from-victoria/"
+              }
+            ]
+          },
+          {
+            "headline": "One Nation is surging – but the real test is NSW",
+            "summary": "Three outlets report on what One Nation's Victorian vote means for NSW. The Daily Telegraph writes that NSW Labor is on notice as a surging One Nation targets the state election; the AFR reports that the Coalition landslide and One Nation's rise rattled NSW MPs as parties raced to draw lessons from the result; and news.com.au canvasses the responses of NSW Labor and the Liberals to One Nation's primary vote.",
+            "tags": [
+              "POLLING",
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/nsw-labor-on-notice-as-surging-one-nation-targets-state-election-after-victorian-vote/news-story/67bc7dee88b5fb4b7793a642fe135935"
+              },
+              {
+                "outlet": "AFR",
+                "url": "https://www.afr.com/politics/both-sides-spooked-in-nsw-by-one-nation-vote-in-victoria-20261129-p61i79"
+              },
+              {
+                "outlet": "News.com.au",
+                "url": "https://www.news.com.au/national/nsw-act/politics/nsw-labor-liberals-respond-to-victoria-election-one-nation-primary/news-story/748462f7dbc77b5e6298e4af71641c81"
+              }
+            ]
+          },
+          {
+            "headline": "The ominous warning for NSW in the Victorian Labor wipeout",
+            "summary": "The Sydney Morning Herald argues there is a warning for NSW in Labor's Victorian defeat. No author or excerpt was supplied with the item.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemlocjYtTmZjY3Y2Nm1FVHJoY0w1amh1M2JGeldyalRjQjRVeEI0Q2NJM1JqYzh6TURmc2RRTktMM0lCbEVJZ2J0eGc5R0R4V3JwdzlCTU9ZaDdRM2s5STNDMVN2cW5mNm1kQzlYZTNsYndaRjJYcEluQmJtLV9wTHFkMnNlQlBxWms2VzBKQ2N1bW16LVI0dlNpX2trcWxtR2xyZlRId01CejZLek5IX01EdGFHZw?oc=5"
+              }
+            ]
+          },
+          {
+            "headline": "Victoria turns into a dead end for Labor",
+            "summary": "The AFR reports that the Albanese government remains confident it can avoid voter backlash, while One Nation believes it can convert its Victorian gains into seats in NSW.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "AFR",
+                "url": "https://www.afr.com/politics/federal/victoria-turns-into-a-dead-end-for-labor-20261129-p61i5z"
+              }
+            ]
+          },
+          {
+            "headline": "One Nation comes for Labor’s heartland and loyal migrant voters",
+            "summary": "The Sydney Morning Herald writes that the Victorian election result has re-energised One Nation and drawn away some of Labor's long-standing supporters.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/national/one-nation-comes-for-labor-s-heartland-and-loyal-migrant-voters-20261130-p61i64.html"
+              }
+            ]
+          },
+          {
+            "headline": "'Landslide to landfill': state braces for poll fight",
+            "summary": "The Canberra Times reports that Liberals campaigning against incumbent Labor governments have been buoyed by the Coalition's emphatic Victorian win. The supplied excerpt is truncated and does not name the states involved.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "The Canberra Times",
+                "url": "https://www.canberratimes.com.au/story/9400093/landslide-to-landfill-state-braces-for-poll-fight/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Ben Raue's Tally Room picks through a long list of undecided Victorian seats, calling the Coalition win clear but the wider picture messy.",
+        "outlet": "The Tally Room",
+        "url": "https://www.tallyroom.com.au/69272"
+      },
+      {
+        "text": "The Poll Bludger tracks late counting in the Victorian state election.",
+        "outlet": "The Poll Bludger",
+        "url": "https://www.pollbludger.net/2026/11/30/victorian-election-late-counting-2/?utm_source=rss&utm_medium=rss&utm_campaign=victorian-election-late-counting-2"
+      },
+      {
+        "text": "The Poll Bludger notes One Nation has picked up an extra federal parliamentary number with the defection of Liberal senator Leah Blyth.",
+        "outlet": "The Poll Bludger",
+        "url": "https://www.pollbludger.net/2026/11/30/federal-politics-open-thread/?utm_source=rss&utm_medium=rss&utm_campaign=federal-politics-open-thread"
+      },
+      {
+        "text": "The Guardian reports federal Labor figures are calling for a \"brutal\" review of the Victorian loss and its possible federal implications.",
+        "outlet": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/29/looks-worse-today-federal-labor-insiders-warn-of-risk-to-albanese-after-disastrous-victorian-election-loss-ntwnfb"
+      },
+      {
+        "text": "Mark Kenny examines how first-term MP Jess Wilson became Victorian premier and what the Liberal comeback says about shifting voter loyalties.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9399832/can-albanese-afford-to-wait-as-one-nation-and-liberals-gain/?src=rss"
+      },
+      {
+        "text": "The ABC reports One Nation support surged in Victoria as the state swung conservative.",
+        "outlet": "ABC News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSGtPYk5ScnJhSVVGN0c5WXFmd25VMGRtZ3pzanNLLVcxeks1WVdzQTdNZEtzY2JiNlBfS3BDejcwdHlrTFI3S0lnQVQ3QmR6YzhvblN3U0J1T3BCRGVCNkF3MGRFZTF2d2diT0pvS3A3NmhoVFV0WHc3b1Y0UU9pNnl3VWE0dENxdndkZ3NSTThEVFo3TjFKM0ZzMA?oc=5"
+      },
+      {
+        "text": "A wire report carried by the South Coast Register says a building industry corruption inquiry is restarting, with its scope potentially widening after the Coalition's win.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9400209/construction-commission-to-expand-after-coalition-win/"
+      }
+    ]
+  }
+}
