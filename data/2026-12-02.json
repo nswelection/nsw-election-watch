@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-02",
+  "nStories": 12,
+  "topLine": "The Coalition opened a new front in the run-up to the March state election, with Opposition Leader Kellie Sloane pledging legislation to give police extra legal protections in pursuits — a promise the ABC reports has already drawn sharp criticism. The Sydney Morning Herald, meanwhile, reports documents showing the Minns government knew its Hunter train-building program would cost $14.2 billion while it was publicly citing a $12 billion figure. Locally, the first of four planned fee-free preschools in the Shoalhaven has opened at Bomaderry.",
+  "briefing": {
+    "topLine": "The Coalition opened a new front in the run-up to the March state election, with Opposition Leader Kellie Sloane pledging legislation to give police extra legal protections in pursuits — a promise the ABC reports has already drawn sharp criticism. The Sydney Morning Herald, meanwhile, reports documents showing the Minns government knew its Hunter train-building program would cost $14.2 billion while it was publicly citing a $12 billion figure. Locally, the first of four planned fee-free preschools in the Shoalhaven has opened at Bomaderry.",
+    "localWatch": "Early education is the clearest local dividend today: Bomaderry Public Preschool has opened with 80 fee-free places as the first of four new Shoalhaven preschools, while the South Coast Register reports on Illawarra suburbs in line for new government-run childcare centres. A NSW advisory panel has also nominated Port Kembla ahead of Newcastle as the preferred site if more cruise capacity is needed, though no funding is committed.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Less budget pressure for Shoalhaven parents as new public preschool opens",
+            "summary": "Bomaderry Public Preschool has officially opened on the grounds of Bomaderry Public School with 80 fee-free places, the South Coast Register reports. It is described as the first of four new fee-free preschools planned for the Shoalhaven.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9401555/bomaderry-public-preschool-opens-with-80-fee-free-places/"
+              }
+            ]
+          },
+          {
+            "headline": "The Illawarra suburbs that could end up with new, government-run childcare centres",
+            "summary": "The South Coast Register reports on which Illawarra suburbs could receive new government-run childcare services. The government has pledged to establish services in areas identified as \"childcare deserts\".",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9400845/the-illawarra-suburbs-that-could-end-up-with-new-government-run-childcare-centres/"
+              }
+            ]
+          },
+          {
+            "headline": "Port Kembla picked over Newcastle as best spot for a cruise ship terminal",
+            "summary": "A NSW advisory panel has recommended Port Kembla as the preferred location should additional cruise ship capacity be required, ahead of Newcastle, according to the South Coast Register. The report notes no government funding has been committed to the proposal.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9401058/port-kembla-nsws-preferred-cruise-terminal-site-over-newcastle/"
+              }
+            ]
+          },
+          {
+            "headline": "Cost-recovery model adopted for sports field lighting",
+            "summary": "Shoalhaven City Council says it has adopted a cost-recovery model for sports field lighting. No further detail is provided in the council's announcement.",
+            "links": [
+              {
+                "outlet": "Shoalhaven City Council",
+                "url": "https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Cost-recovery-model-adopted-for-sports-field-lighting"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "NSW Liberals promise protections for officers as police record deadliest year of pursuits",
+            "summary": "Opposition Leader Kellie Sloane has promised further legal protections for police officers involved in pursuits, including pursuits of e-bike riders, after a string of officers faced criminal charges, the Sydney Morning Herald reports. The ABC reports Sloane has pledged to introduce the legislation to parliament after the March election, covering pursuits in which deaths or injuries have occurred, and that the pledge has been described as \"quite shocking\". The Australian reports the Liberals and Nationals are jointly promising the new protections as the election nears.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "SMH.com.au",
+                "url": "https://www.smh.com.au/politics/nsw/nsw-liberals-promise-protections-for-officers-as-police-record-deadliest-year-of-pursuits-20261201-p61iqd.html"
+              },
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-01/nsw-kellie-sloane-police-protections-state-election-promise/107447230"
+              },
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/news/latest-news/liberals-nationals-pledge-new-legal-protections-for-nsw-police-as-election-nears/news-story/925ecd5390ec423191c9c7b88ec668cc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "The secret documents that show Minns downplayed train-building investment by $2.2 billion",
+            "summary": "The Sydney Morning Herald reports that documents show the state government knew its Hunter train-building program would cost $14.2 billion months before it repeatedly promoted a $12 billion price tag.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "SMH.com.au",
+                "url": "https://www.smh.com.au/politics/nsw/the-secret-documents-that-show-minns-downplayed-train-building-investment-by-2-2-billion-20261202-p61iiq.html"
+              }
+            ]
+          },
+          {
+            "headline": "NSW keeps revenue collection above expenditure for fourth year running",
+            "summary": "The Mandarin reports that NSW has kept revenue collection above expenditure for a fourth consecutive year.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "The Mandarin",
+                "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOblQ0UHlDSjVDNnZGaUNpRmdrVlFtN3FsYXdSZDN6S1dyek83TlRwQkVES20tSUZMbVhRbUlLaDdYRGVDTWZVWGpGTkVxU1ZwQjlQeXlTa3J4Z2ZpZFFxN0h6TXBseHZObmpZWHNpQ2FqZ05hMUNvZ3JMUFdPZ0hBTXVwNFRyc2dfa0tPMUVqQlVFci04c0h4aVpHOENpV2pwYUNGc1YtTmdvcHV0OGc?oc=5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "A future fund for councils? NSW councillors want investment review",
+            "summary": "The Mandarin reports NSW councillors are seeking a review of council investment arrangements, raising the idea of a future fund for the local government sector.",
+            "links": [
+              {
+                "outlet": "The Mandarin",
+                "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYjhkVzZPSUZLRVhjcWYxbm1xVG1rMjY3NjE1Z25VNEVtcVpULVl6OFY3bzJlS1pfZmdIbmJScHpKbkZxYnJaTXZVSWg5NnQyX3R6LTdSd0NQUnZSR2RKalVsZGxVVkoxLVlLMEpfYlFEX2JqSS1UNTlmeDBkXzdCX3kwQ2xMZy14Y3RoZHJqbU5MaDg0WkMtNTdtYXlvYTU5VE41d1NsNA?oc=5"
+              }
+            ]
+          },
+          {
+            "headline": "Why Wollongong's skydiving base is back out to tender after 25 years",
+            "summary": "Wollongong City Council has opened a tender for skydiving operations at Stuart Park, with the current operator facing a change after 25 years, the Illawarra Mercury reports. The South Coast Register reports a rival operator has entered the tender contest.",
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9386029/stuart-park-skydiving-licence-opened-to-tender-by-council/?src=rss"
+              },
+              {
+                "outlet": "South Coast Register",
+                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcXg4bGthS3U4c282TGktWVFLTmloVE04OHMzTFk0R3VLeTRTcmtZX0ZuRTVoTVVKeXpON2tfYXFHb3ozWkhtMDVXV0VPTlNWN1NZUHUtNWhXdXpvSXpVWXpjbEh5NFk4ZElGRGpYdFJ0eUVId3c1WjltbTh4VUx2aDhmR2gtdGVraEVzcTR2cFJPU2h6ejJ4NnVjZVFFRWVHd3JpTngybVllaDNlcjVCeHZBVQ?oc=5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Minns’ push for Labor to be ‘business friendly’ thrusts spotlight on his own backyard",
+            "commentator": "SMH NSW political coverage",
+            "summary": "The Sydney Morning Herald argues the Premier's call for Labor to take a more pro-business stance turns attention back onto his own government's record. The paper reads his remarks as a veiled swipe at Prime Minister Anthony Albanese over federal economic policy.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "SMH.com.au",
+                "url": "https://www.smh.com.au/politics/nsw/minns-push-for-labor-to-be-business-friendly-thrusts-spotlight-on-his-own-backyard-20261201-p61isp.html"
+              }
+            ]
+          },
+          {
+            "headline": "Property slump shows stamp duty must be dumped",
+            "commentator": "Sydney Morning Herald",
+            "summary": "The Herald argues the NSW government is unhealthily dependent on property market swings through stamp duty, and that this year's downturn strengthens the case for replacing the tax.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "SMH.com.au",
+                "url": "https://www.smh.com.au/business/the-economy/property-slump-shows-stamp-duty-must-be-dumped-20261201-p61ius.html"
+              }
+            ]
+          },
+          {
+            "headline": "“Wave of juvenile crime” – Minns needs to get tough on crime",
+            "commentator": "Trent Nikolic (2GB)",
+            "summary": "On 2GB, Trent Nikolic has urged the Minns government to take a tougher approach to youth crime following recent high-profile incidents.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "2GB",
+                "url": "https://www.2gb.com/wave-of-juvenile-crime-minns-needs-to-get-tough-on-crime/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Crikey examines whether landslide state election defeats drag down federal governments, finding the historical record cuts both ways.",
+        "outlet": "Crikey",
+        "url": "https://www.crikey.com.au/2026/12/01/victorian-election-results-anthony-albanese-federal-election/"
+      },
+      {
+        "text": "Anthony Albanese has distanced himself from Victorian Labor's defeat, describing the result as a referendum on the state government, The Guardian reports.",
+        "outlet": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government"
+      },
+      {
+        "text": "The Daily Telegraph reports the Prime Minister has been criticised within his own party over his handling of blame for Labor's Victorian election loss.",
+        "outlet": "The Daily Telegraph",
+        "url": "https://www.dailytelegraph.com.au/news/nsw/pm-slammed-by-his-own-for-dodging-the-blame-on-alps-electoral-annihilation/news-story/f3e6fc7f5c808caf028fddc1703aaeed"
+      },
+      {
+        "text": "The Sydney Morning Herald maps the biggest issue in each Victorian electorate, with an expert cautioning that the Coalition's landslide should not be read as a clear endorsement of its policies.",
+        "outlet": "Sydney Morning Herald",
+        "url": "https://www.smh.com.au/politics/victoria/what-was-the-biggest-issue-in-your-electorate-view-our-map-to-find-out-20261202-p61igp.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      },
+      {
+        "text": "The Australian reports new Victorian Premier Jess Wilson has dismissed public service chiefs and named replacements — a reminder of how quickly incoming governments reshape the bureaucracy.",
+        "outlet": "The Australian",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRGF2RURCQ3ZDcU5aRmNpdzAzeERsME00SHlCWDlOOVhMSnZXNDRJc0cwWXhZNndXTFMzcGhYTlhmaUg2ZmZKWTVEQktLejdHeml3R1B1UmRwUXRCaUpzVFpMeTd4YWdVcFAtZlV2dWJGWUduWVU3UWozSnpqWjg3eHNMbGEyVHJmZnZMRktFZUFhWWQtNXNqMXpHSFFQcndLdUlXYXdUYkVZVDNmZVpRTHdHM0RCS1NVdkQwTWYyaVFaQmJJSE91MlZjQTdnNGlDTVlRSV9tU05DemRid2VGbjBqelNXMDFa?oc=5"
+      }
+    ]
+  }
+}
