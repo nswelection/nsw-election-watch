@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-04",
+  "nStories": 21,
+  "topLine": "Premier Chris Minns has announced an end to public native forest logging in NSW by 2030, a major pre-election environment and budget decision reported across four outlets, while the Greens launched their first big policy pitch for the March poll. On the campaign's financial side, the AFR reports the NSW Liberals are facing a $600,000 shortfall for television advertising with about 100 days until polling day. Locally, the Coalition has promised to keep the Batemans Bay emergency department open, and South Coast Labor MPs are reported to be uneasy after the Victorian election result.",
+  "briefing": {
+    "topLine": "Premier Chris Minns has announced an end to public native forest logging in NSW by 2030, a major pre-election environment and budget decision reported across four outlets, while the Greens launched their first big policy pitch for the March poll. On the campaign's financial side, the AFR reports the NSW Liberals are facing a $600,000 shortfall for television advertising with about 100 days until polling day. Locally, the Coalition has promised to keep the Batemans Bay emergency department open, and South Coast Labor MPs are reported to be uneasy after the Victorian election result.",
+    "localWatch": "The far south coast is already in the campaign frame, with the Coalition pledging to stop the closure of the Batemans Bay emergency department and the Daily Telegraph reporting South Coast Labor MPs voicing concern after Victoria's result. Infrastructure news also runs the length of the corridor: construction starting on the Albion Park Bypass, $120 million more for the Dapto motorway ramps, and Kangaroo Valley's Hampden Bridge reopening to heavy vehicles, even as the Illawarra Mercury reports record bed block in Illawarra hospitals.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "NSW Coalition promises to stop closure of Batemans Bay emergency department",
+            "summary": "The ABC reports the Coalition has committed to keeping the far south coast emergency department at Batemans Bay open if it wins office, in one of the first election promises ahead of next year's NSW poll.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-03/batemans-bay-emergency-department-coalition-promise/107455632"
+              }
+            ]
+          },
+          {
+            "headline": "‘A warning’: Labor MPs concerned after Victoria election bloodbath",
+            "summary": "The Daily Telegraph, in its South Coast coverage, reports that Labor MPs have expressed concerns following the Victorian election result, with the report identifying South Coast Labor MPs Liza Butler and Michael Holland. No further detail was supplied with the headline.",
+            "tags": [
+              "POLLING"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/thesouthcoastnews/south-coast-labor-mps-liza-butler-michael-holland-reveal-concerns-after-major-liberal-victorian-win/news-story/9d1ff8c802b99e629322c1f8f19f7177"
+              }
+            ]
+          },
+          {
+            "headline": "Illawarra hospital crisis hits 'unprecedented' level with more than 130 people stranded",
+            "summary": "The Illawarra Mercury reports 133 patients were stranded in the region's hospitals as bed block reached a level described in the report as \"unsustainable\", while emergency department treatment times improved.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9346248/illawarra-bed-block-unsustainable-133-patients-stranded/"
+              }
+            ]
+          },
+          {
+            "headline": "After years of preliminary works, construction of the Albion Park Bypass begins",
+            "summary": "The Illawarra Mercury reports construction has started on the $40 million Albion Park Bypass after years of preliminary works, with the NSW Premier describing the project as a \"big win\" for people in the area.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9402397/work-resumes-on-the-40-million-albion-park-bypass-project/?src=rss"
+              }
+            ]
+          },
+          {
+            "headline": "Enough compensation? What homeowners affected by Dapto motorway ramps will get",
+            "summary": "The South Coast Register reports NSW has committed a further $120 million to fast-track the Dapto motorway ramps, taking total funding to $150 million, with federal funding still required. The report also examines what compensation affected homeowners will receive.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9401824/dapto-motorway-ramps-fast-tracked-with-120-million-boost/"
+              }
+            ]
+          },
+          {
+            "headline": "Key freight route restored as Hampden Bridge reopens to heavy vehicles",
+            "summary": "The NSW Government says the load limit on Kangaroo Valley's Hampden Bridge has been increased to 44.5 tonnes, reopening one of the Illawarra's key freight corridors to heavy vehicles.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/key-freight-route-restored-as-hampden-bridge-reopens-to-heavy-vehicles"
+              }
+            ]
+          },
+          {
+            "headline": "‘Game changer’: New look inside the mega $330m coastal hospital",
+            "summary": "The Daily Telegraph reports on the new $330 million Eurobodalla Regional Hospital, which it says is set to open in 2027.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/thesouthcoastnews/inside-the-new-330m-eurobodalla-regional-hospital-set-to-open-in-2027/news-story/b7baa27f12a4ecec7b27fc8b8ade3c09"
+              }
+            ]
+          },
+          {
+            "headline": "Controversially rezoned Kiama site sells for more than double the previous price",
+            "summary": "The Illawarra Mercury reports a Kiama site has sold for $6.82 million following a disputed rezoning, which the paper says delivered a sizeable windfall to the seller.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9402579/kiama-site-sells-for-682-million-after-disputed-rezoning/?src=rss"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "NSW Liberals face $600k shortfall for TV ads 100 days from election",
+            "summary": "The AFR reports state director Mark Neeham has told Liberal members in an email that the party faces a $600,000 shortfall for television advertising, and that unless it records its \"best fundraising week ever\" campaign ads would have to be cut.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "AFR",
+                "url": "https://www.afr.com/politics/nsw-liberals-face-600k-shortfall-for-tv-ads-100-days-from-election-20261203-p61jly"
+              }
+            ]
+          },
+          {
+            "headline": "NSW Greens bank on economy to replicate success in Victoria",
+            "summary": "The Sydney Morning Herald reports the NSW Greens have released their first major policy pitch ahead of the March election, with the party looking to the economy to repeat gains made in Victoria.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/politics/nsw/nsw-greens-bank-on-economy-to-replicate-success-in-victoria-20261204-p61jfn.html"
+              }
+            ]
+          },
+          {
+            "headline": "'Energised' Liberals pitching 100 day plan to fix state",
+            "summary": "The South Coast Register reports a state Liberal leadership hopeful has pitched a 100-day plan including tax cuts and a crime crackdown, buoyed by recent major election gains. The supplied summary does not name the leader or the state involved.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9402748/energised-liberals-pitching-100-day-plan-to-fix-state/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "NSW to end public native forest logging, saving taxpayers millions each year",
+            "summary": "Premier Chris Minns has announced that public native forest logging in NSW will be phased out by 2030, following warnings that Forestry Corporation losses could reach $1 billion. The AFR reports $500 million will be invested in softwood plantations, the Daily Telegraph describes an $810 million overhaul, and the Guardian reports the policy would protect 1.5 million hectares of bushland and applies if Labor wins the election, putting NSW alongside Victoria and Western Australia.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/politics/nsw/nsw-to-end-public-native-forest-logging-saving-taxpayers-millions-each-year-20261204-p61jk7.html"
+              },
+              {
+                "outlet": "AFR",
+                "url": "https://www.afr.com/companies/manufacturing/nsw-to-join-vic-wa-ban-on-native-forest-logging-by-2030-20261204-p61jkl"
+              },
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election"
+              },
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/nsw-premier-chris-minns-to-end-native-forest-logging-by-2030-to-stem-1b-blowout/news-story/c27e7558f770f5b5cddaec8e6351f595"
+              }
+            ]
+          },
+          {
+            "headline": "Albanese government approves largest coalmine expansion in NSW history",
+            "summary": "The Guardian reports the federal Environment Protection Agency has approved the Hunter Valley Operations Continuation Project, allowing mining until 2045 in what it describes as the largest coalmine expansion in NSW history, expected to result in more than 800 million tonnes of climate pollution; it had previously been approved at state level. The South Coast Register reports a 20-year extension for a major coal mine has drawn an outcry from climate groups, with the project labelled a \"climate bomb\".",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history"
+              },
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9402718/massive-coal-mine-extension-labelled-climate-bomb/"
+              }
+            ]
+          },
+          {
+            "headline": "Electric vehicle road user charge to be reset",
+            "summary": "The NSW Government says it will accept Parliament's advice to reset the former government's electric vehicle road user charge, which it says is intended to ensure all road users contribute to road upkeep.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/electric-vehicle-road-user-charge-to-be-reset"
+              }
+            ]
+          },
+          {
+            "headline": "39-storey Wollongong development greenlit by Planning despite council, public concerns",
+            "summary": "The Illawarra Mercury reports state planners have recommended approval of a 540-apartment, five-tower development in the Wollongong CBD, despite concerns raised about blocked views and traffic by the council and members of the public.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9402539/wollongongs-crown-square-plan-recommended-for-approval/"
+              }
+            ]
+          },
+          {
+            "headline": "Rent-to-own car company investigated for potential consumer law breach",
+            "summary": "The ABC reports NSW Fair Trading has opened an investigation into rent-to-own car company Splend, examining whether it has breached consumer law, after dozens of complaints from rideshare drivers.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-03/nsw-fair-trading-investigating-splend-rideshare-driver-contracts/107448734"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "126 NSW Police officers caught over confidential data breaches",
+            "summary": "The ABC reports that 126 NSW Police officers were reported for unauthorised access to or disclosure of confidential information over the period examined, and that only 59 of those complaints were investigated.",
+            "tags": [
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-03/nsw-police-unauthorised-access-domestic-violence-details-lecc/107457814"
+              }
+            ]
+          },
+          {
+            "headline": "This Sydney council wants to protect its tiny parks. Developers say it will frustrate housing",
+            "summary": "The Sydney Morning Herald reports a Sydney council's proposed rules to protect inner-city \"pocket parks\" are being criticised by developers, who say the measures are stalling housing.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/politics/nsw/this-sydney-council-wants-to-protect-its-tiny-parks-developers-say-it-will-frustrate-housing-20261203-p61idl.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "What Victoria’s election maths means for One Nation in NSW",
+            "commentator": "AFR",
+            "summary": "The AFR argues that optional preferential voting and a stronger Labor vote could reshape One Nation's prospects at the March NSW election, even after preferences blocked the party's push in Victoria.",
+            "links": [
+              {
+                "outlet": "AFR",
+                "url": "https://www.afr.com/politics/federal/what-victoria-s-election-math-means-for-one-nation-in-nsw-20261203-p61iq2"
+              }
+            ]
+          },
+          {
+            "headline": "This is the moment for proportional representation",
+            "commentator": "Ben Raue (The Tally Room)",
+            "summary": "Ben Raue writes that last weekend's Victorian state election was a sharp lesson about the single-member electoral system used for Victoria's lower house and similar chambers around Australia, and argues the case for proportional representation.",
+            "links": [
+              {
+                "outlet": "The Tally Room",
+                "url": "https://www.tallyroom.com.au/69292"
+              }
+            ]
+          },
+          {
+            "headline": "Libs fumble plan to recruit One Nation defector",
+            "commentator": "James O'Doherty (The Daily Telegraph)",
+            "summary": "In a Daily Telegraph opinion piece, James O'Doherty writes that infighting has halted a Liberal plan to place One Nation defector Rod Roberts on the party's ticket. Only the headline was supplied.",
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/opinion/james-odoherty-bitter-infighting-halts-libs-plan-to-parachute-one-nation-defector-rod-roberts-onto-ticket/news-story/ae36dc8d8ea7eba2816437481e5f641e"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Victoria: new Premier Jess Wilson has named her ministry, with former Liberal leader John Pesutto given the speakership rather than a cabinet post.",
+        "outlet": "AFR",
+        "url": "https://www.afr.com/politics/pesutto-given-speaker-as-jess-wilson-names-new-ministers-20261203-p61jfx"
+      },
+      {
+        "text": "Victoria: an inquiry has heard evidence about then-minister Jacinta Allan's meetings with former CFMEU figure John Setka during COVID-19 and about government efforts to curb union conduct described as \"extreme\".",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9402598/government-struggled-to-curb-extreme-cfmeu-aggression/"
+      },
+      {
+        "text": "Federal: the Daily Telegraph reports Nationals senator Matt Canavan has launched a \"Victoria first, Albanese next\" campaign.",
+        "outlet": "The Daily Telegraph",
+        "url": "https://www.dailytelegraph.com.au/news/nsw/canavan-launches-victoria-first-albanese-next-campaign/news-story/8c1a3e7f21a94bc9b76ffc3eb51108be"
+      }
+    ]
+  }
+}
