@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-08",
+  "nStories": 17,
+  "topLine": "NSW politics is dominated by a new Newspoll showing a record One Nation vote, with the Daily Telegraph reporting Premier Chris Minns describing the contest as an \"arm wrestle of a lifetime\" as Labor's primary vote falls ahead of the March election. Election analyst Antony Green has weighed in on what the poll numbers mean under optional preferential voting, while The Australian reports the Nationals are open to a possible preference arrangement with Labor to hold off One Nation in the bush. Locally, the NSW Government announced a $4 million SES facility for St Georges Basin, and the Country Mayors Association condemned the decision to end public native forestry.",
+  "briefing": {
+    "topLine": "NSW politics is dominated by a new Newspoll showing a record One Nation vote, with the Daily Telegraph reporting Premier Chris Minns describing the contest as an \"arm wrestle of a lifetime\" as Labor's primary vote falls ahead of the March election. Election analyst Antony Green has weighed in on what the poll numbers mean under optional preferential voting, while The Australian reports the Nationals are open to a possible preference arrangement with Labor to hold off One Nation in the bush. Locally, the NSW Government announced a $4 million SES facility for St Georges Basin, and the Country Mayors Association condemned the decision to end public native forestry.",
+    "localWatch": "The Shoalhaven is set for a $4 million purpose-built SES base at St Georges Basin on The Wool Road, which the NSW SES says will strengthen local storm and flood response. Regional discontent is also sharpening, with the Country Mayors Association of NSW — whose statement was published by Shoalhaven City Council — attacking the Minns Government's native forestry decision as a betrayal of the bush.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "NSW Government investing $4 million in new SES facility to boost Shoalhaven storm and flood response",
+            "summary": "The NSW SES says the state government is investing $4 million in a new purpose-built SES unit at St Georges Basin to support local volunteers before, during and after emergencies across the Shoalhaven. The South Coast Register reports the base is planned for The Wool Road, with dedicated space for training, emergency vehicles and equipment.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW SES",
+                "url": "https://www.ses.nsw.gov.au/news/nsw-government-investing-4-million-new-ses-facility-boost-shoalhaven-storm-and-flood-response"
+              },
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9404793/site-announced-for-4-million-st-georges-basin-ses-base/"
+              }
+            ]
+          },
+          {
+            "headline": "Country mayors condemn forestry decision as betrayal of regional NSW",
+            "summary": "Shoalhaven City Council has published a statement in which the Country Mayors Association of NSW criticises the Minns Labor Government's decision to abolish public native forestry. The association describes it as one of the most centralised and disrespectful decisions imposed on regional, rural and remote NSW in recent memory.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Shoalhaven City Council",
+                "url": "https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Country-mayors-condemn-forestry-decision-as-betrayal-of-regional-NSW"
+              }
+            ]
+          },
+          {
+            "headline": "The Shellharbour solution to get stranded seniors out of hospital sooner",
+            "summary": "The Illawarra Mercury reports NSW Health will assess repurposing Shellharbour Hospital as an aged care site, a proposal it says is aimed at freeing up 114 stranded patients.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9395134/nsw-health-to-turn-shellharbour-hospital-into-aged-care-site/"
+              }
+            ]
+          },
+          {
+            "headline": "Housing crisis solution: This builder just completed four Illawarra homes in 13 months",
+            "summary": "Four row homes at Corrimal are nearing completion in what the Illawarra Mercury reports is believed to be the first project built using a NSW Housing Pattern Book design.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9403183/nsw-housing-pattern-book-row-homes-near-completion-in-corrimal/"
+              }
+            ]
+          },
+          {
+            "headline": "Guilt, fear and sleep deprivation: Wollongong doctors feel pressure to work long hours",
+            "summary": "The Illawarra Mercury reports a Wollongong Hospital doctor has raised concerns about chronic sleep deprivation and staff shortages, criticising what the paper quotes as an \"archaic award system\" and its effect on patient care.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9253321/wollongong-hospital-doctor-warns-of-archaic-award-system/"
+              }
+            ]
+          },
+          {
+            "headline": "New names proposed for Badagarang parks",
+            "summary": "Shoalhaven City Council says new parks and open spaces planned for the suburb of Badagarang could be named in honour of Aboriginal people who played an important role in the Shoalhaven's history.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Shoalhaven City Council",
+                "url": "https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/New-names-proposed-for-Badagarang-parks"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "Minns says Labor in ‘arm wrestle of a lifetime’ with One Nation",
+            "summary": "The Daily Telegraph reports a new NSW Newspoll in which One Nation overtakes the Coalition and Labor's primary vote drops, with Premier Chris Minns quoted describing the contest as an \"arm wrestle of a lifetime\". On 2GB, The Australian's NSW politics reporter Lachlan Leeming told Bill Woods the polling ahead of the March state election suggests One Nation would perform better than it did at the Victorian election, and that the challenge for Minns is one of persuading voters.",
+            "tags": [
+              "POLLING"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/national/one-nation-overtakes-coalition-in-shock-nsw-newspoll-as-labor-primary-vote-drops/news-story/ed3390b76369f416529eca743642e5a7"
+              },
+              {
+                "outlet": "2GB",
+                "url": "https://www.2gb.com/alarm-bells-ringing-record-one-nation-vote-in-latest-nsw-polling-has-minns-worried/"
+              }
+            ]
+          },
+          {
+            "headline": "Nats open to possible Labor deal to beat One Nation in bush",
+            "summary": "The Australian reports the Nationals are open to a possible preference arrangement with Labor that could help lock One Nation out of seats in regional NSW. The article is behind a paywall and no further detail was available in the supplied text.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/labor-preferences-could-help-nationals-lock-out-one-nation-in-regional-nsw/news-story/f6fa363e09d5f2fc2161ff2f615c3216"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "The government developer pledged 22,000 homes by 2029. It is already well short",
+            "summary": "The Sydney Morning Herald reports state developer Landcom has delivered 3966 homes in the first two years of its commitment to significantly boost housing supply, against a pledge of 22,000 homes by 2029.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/politics/nsw/the-government-developer-pledged-22-000-homes-by-2029-it-is-already-well-short-20261207-p61j83.html"
+              }
+            ]
+          },
+          {
+            "headline": "Why your new airport Metro commute faces fresh delay",
+            "summary": "The Daily Telegraph reports the Western Sydney Airport metro faces a fresh delay, citing what it describes as a secret review of the testing timeline. The article is behind a paywall and no further detail was available in the supplied text.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/western-sydney-airport-metro-faces-fresh-delay-as-secret-review-exposes-testing-timeline/news-story/e9268fb11c04a4a13ec329725292106c"
+              }
+            ]
+          },
+          {
+            "headline": "NSW man with possible Ebola transported to biocontainment facility for testing",
+            "summary": "NSW Health says a man who recently returned from a work trip to the Democratic Republic of the Congo is being tested at the NSW Biocontainment Centre at Westmead after reporting symptoms that authorities say could be consistent with a range of infections. The ABC reports the state's chief health officer described the risk to the public as negligible, and authorities say the man was not symptomatic on his flight home.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+              },
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576"
+              },
+              {
+                "outlet": "ABC News (explainer)",
+                "url": "https://www.abc.net.au/news/2026-12-07/what-is-ebola-explainer-amid-potential-case-in-nsw/107468578"
+              }
+            ]
+          },
+          {
+            "headline": "The ‘unseen sacrifice’: New Sydney memorial for veterans who have served post-1990",
+            "summary": "The Sydney Morning Herald reports Premier Chris Minns has launched a new memorial in Sydney's Domain honouring NSW veterans who have served since 1990 and their families.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/national/nsw/the-unseen-sacrifice-new-sydney-memorial-for-veterans-who-have-served-post-1990-20261207-p61k6u.html"
+              }
+            ]
+          },
+          {
+            "headline": "Revealed: When this long-shuttered Sydney pool will finally reopen",
+            "summary": "The Sydney Morning Herald reports the state government has committed funding to reopen a Sydney pool that closed more than two years ago, and sets out the expected timing.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/national/nsw/revealed-when-this-long-shuttered-sydney-pool-will-finally-reopen-20261208-p61kel.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "Luxurious but skinny apartment block planned for pricey waterfront location",
+            "summary": "The Illawarra Mercury reports a Wollongong City Council report recommends approving four luxury apartments in an eight-storey building at 32 Cliff Road.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9404130/council-report-backs-cliff-road-apartment-plan-in-wollongong/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Newspoll, the NSW Election, Vote Share and OPV",
+            "commentator": "Antony Green (election analyst)",
+            "summary": "Antony Green writes that he generally avoids commenting on opinion polls, given how much poll analysis is already published, but turns to the latest Newspoll to examine NSW vote shares and the implications of optional preferential voting.",
+            "tags": [
+              "POLLING",
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "Antony Green's Election Blog",
+                "url": "https://antonygreen.com.au/newspoll-the-nsw-election-vote-share-and-opv/"
+              }
+            ]
+          },
+          {
+            "headline": "VIDEO: Can New South Wales avoid the 'anti-Labor tide' that swept through Victoria?",
+            "commentator": "Sarah Ferguson and Laura Tingle (ABC 7.30)",
+            "summary": "ABC's 7.30, presented by Sarah Ferguson and featuring political analysis from Laura Tingle, asks whether NSW can avoid the anti-Labor swing seen at the Victorian state election.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-07/can-nsw-avoid-anti-labor-tide-that-swept-victoria-state-election/107471736"
+              }
+            ]
+          },
+          {
+            "headline": "Labor feared One Nation, but the bigger worry is on its left",
+            "commentator": "ABC News",
+            "summary": "The ABC argues that the Victorian election result has shown Labor strategists that polarisation is reaching them, and that the party's greater electoral threat may come from the Greens and the left rather than One Nation.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-07/greens-election-result-labor-threat-from-left/107467814"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "News.com.au reports Labor's primary vote has fallen to 25 per cent in two new polls, with One Nation narrowly outpolling the government on primaries.",
+        "outlet": "News.com.au",
+        "url": "https://www.news.com.au/national/politics/labors-primary-vote-crashes-to-25-per-cent-as-one-nation-surges-in-polls/news-story/8ceba27bc4130ff92b8944c445696c0d"
+      },
+      {
+        "text": "The Sydney Morning Herald reports Victorian voters have lifted Angus Taylor to his strongest polling position, though it notes some argue the bounce masks Coalition weaknesses elsewhere.",
+        "outlet": "SMH",
+        "url": "https://www.smh.com.au/politics/federal/victorian-voters-propel-angus-taylor-to-his-strongest-poll-position-20261207-p61kfq.html"
+      },
+      {
+        "text": "The South Coast Register reports a premier has defended a new coalition government's removal of Indigenous and pride flags as a backlash and \"culture war\" claims continue.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9404817/premier-defends-flag-removals-amid-culture-war-claims/"
+      }
+    ]
+  }
+}
