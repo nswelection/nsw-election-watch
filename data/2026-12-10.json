@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-10",
+  "nStories": 15,
+  "topLine": "NSW polling dominated the day, with the Sydney Morning Herald reporting the Coalition and One Nation now level on primary vote against Chris Minns' minority Labor government, and The Conversation arguing optional preferential voting is leaving Labor well placed. The ICAC used the run-in to the March election to publish new corruption-prevention material and warn about corruption risks, while the government announced a ban on smart glasses in public schools from 2027. Locally, the Minns government confirmed a $600,000 expansion of the St Georges Basin artificial reef and Shoalhaven City Council launched a system to speed up development application assessments.",
+  "briefing": {
+    "topLine": "NSW polling dominated the day, with the Sydney Morning Herald reporting the Coalition and One Nation now level on primary vote against Chris Minns' minority Labor government, and The Conversation arguing optional preferential voting is leaving Labor well placed. The ICAC used the run-in to the March election to publish new corruption-prevention material and warn about corruption risks, while the government announced a ban on smart glasses in public schools from 2027. Locally, the Minns government confirmed a $600,000 expansion of the St Georges Basin artificial reef and Shoalhaven City Council launched a system to speed up development application assessments.",
+    "localWatch": "South Coast fishers are the focus of a $600,000 artificial reef expansion at St Georges Basin with work expected in late 2027, while Shoalhaven City Council says a new system will fast-track DA assessments. Transport for NSW has published fresh construction images from the Jervis Bay Road and Princes Highway intersection project.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Bigger reef, better fishing for St Georges Basin, South Coast",
+            "summary": "The NSW government says South Coast recreational fishers will benefit from an expanded artificial reef at St Georges Basin and the release of almost 1,000 juvenile mulloway. The South Coast Register reports the expansion is costed at $600,000, with work expected in late 2027.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/bigger-reef-better-fishing-for-st-georges-basin-south-coast"
+              },
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9406063/600000-plan-to-expand-st-georges-basin-artificial-reef/"
+              }
+            ]
+          },
+          {
+            "headline": "Council launches new system to fast-track DA assessments",
+            "summary": "Shoalhaven City Council has announced a new system intended to speed up the assessment of development applications. No further detail was supplied beyond the council's announcement.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Shoalhaven City Council",
+                "url": "https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Council-launches-new-system-to-fast-track-DA-assessments"
+              }
+            ]
+          },
+          {
+            "headline": "November 2026 - Photo gallery - Jervis Bay Road and Princes Highway intersection",
+            "summary": "Transport for NSW has released images taken during November 2026 construction work at the Jervis Bay Road and Princes Highway intersection.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Transport for NSW",
+                "url": "https://www.transport.nsw.gov.au/projects/current-projects/november-2026-photo-gallery-jervis-bay-road-and-princes-highway"
+              }
+            ]
+          },
+          {
+            "headline": "New surface, new goals for Kiama netball courts",
+            "summary": "Kiama Council reports resurfacing work has been completed on the Kiama netball courts. No further detail was supplied in the council's notice.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Kiama Council",
+                "url": "https://www.kiama.nsw.gov.au/Council/News/New-surface-new-goals-for-Kiama-netball-courts"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "So far, three current Wollongong councillors are taking a tilt at parliament in March",
+            "summary": "The South Coast Register has updated its guide to the March 2027 state election across five Illawarra seats, reporting that three sitting Wollongong councillors are so far seeking election to parliament.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9368338/what-illawarra-voters-need-to-know-ahead-of-the-2027-nsw-election/?src=rss"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Smart glasses to be banned in NSW public schools from 2027",
+            "summary": "The NSW government says smart glasses will be banned in public schools from next year, with the Minns government citing classroom distraction and concerns about covert recording of students and staff. The Daily Telegraph also reports the ban, framing it around covert filming and privacy concerns.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/smart-glasses-to-be-banned-nsw-public-schools-from-2027"
+              },
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/nsw-public-schools-to-ban-smart-glasses-amid-covert-filming-and-privacy-fears/news-story/edea6dd75cf558f01dc4c602de9d960d"
+              }
+            ]
+          },
+          {
+            "headline": "ED patients waiting more than 45 hours at Western Sydney hospitals",
+            "summary": "The ABC reports new Bureau of Health Information data showing long emergency department waits for patients at Greater Western Sydney hospitals.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-09/nsw-bureau-of-health-information-report-western-sydney-ed/107477766"
+              }
+            ]
+          },
+          {
+            "headline": "9000 sqkm opened for gas exploration in NSW",
+            "summary": "The Daily Telegraph reports that a gas exploration licence covering 9,000 square kilometres has been awarded in NSW as a court prepares to hand down a ruling on the Narrabri project.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/gas-exploration-licence-awarded-as-court-prepares-to-deliver-narrabri-ruling/news-story/6f6e18303bdd76cc307148ff229718f0"
+              }
+            ]
+          },
+          {
+            "headline": "Fears power bills may soar under housing code overhaul",
+            "summary": "The South Coast Register reports concerns that higher energy costs could be a side effect of plans to lift lagging housing construction through changes to the housing code.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9405977/fears-power-bills-may-soar-under-housing-code-overhaul/"
+              }
+            ]
+          },
+          {
+            "headline": "Canterbury Hospital Redevelopment another step closer",
+            "summary": "The NSW government has appointed a main works contractor for the Canterbury Hospital Redevelopment, which it says will expand healthcare for Canterbury and surrounding suburbs.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/works-contractor-appointed-canterbury-hospital"
+              }
+            ]
+          },
+          {
+            "headline": "Minns Labor Government invests $500,000 to improve safety for female runners",
+            "summary": "The NSW government has announced $500,000 in grants under the Run My Way program, which it says is aimed at making it safer for women and girls to be active.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/departments-and-agencies/office-of-sport/news-media/run-my-way-grant-program-awards-half-million"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "ICAC issues warning on corruption leading into NSW election",
+            "summary": "The Canberra Times has published footage supplied by the ICAC in which commissioner John Hatzistergos and director Lisa Stockley outline corruption reporting in NSW ahead of the state election. The commission has separately published its \"State of corruption in NSW\" corruption-prevention publication for December 2026.",
+            "tags": [
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "The Canberra Times",
+                "url": "https://www.canberratimes.com.au/video/politics/xc3pkou/icac-issues-warning-on-corruption-leading-into-nsw-election/"
+              },
+              {
+                "outlet": "NSW ICAC",
+                "url": "https://www.icac.nsw.gov.au/prevention/corruption-prevention-publications/latest-corruption-prevention-publications/state-of-corruption-nsw-2026"
+              }
+            ]
+          },
+          {
+            "headline": "Minns put on election notice by NSW councils",
+            "summary": "The Mandarin reports that NSW councils have put the Minns government on notice ahead of the state election. No further detail was supplied beyond the headline.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Mandarin",
+                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWt2bkN0X25STVZzQ0h4a1U3ZDhZV1BmRXcxQ0N6Y3d0SEgwdlAybEh6WmY3MzNJandQRXd6TlJrYk9aOVBkeGlNeTJyZWpBc3hWTFRRVW5FSGxKVEdfZDZvYkt5OGRZVWowbkhfQnRKSHI1YkFraG1FTWdDbGxONmdVMlpmWktGeXdB?oc=5"
+              }
+            ]
+          },
+          {
+            "headline": "UOW shock as prominent university council member quits after just eight months",
+            "summary": "The Illawarra Mercury reports that a University of Wollongong council member has resigned after eight months, and that the member had been considered a likely nominee for the next chancellor.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9406053/stephen-martin-resigns-from-university-of-wollongong-council/?src=rss"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Coalition, One Nation tied on preferences in three-horse race with NSW Labor",
+            "summary": "The Sydney Morning Herald reports the NSW Coalition and One Nation are now level on primary vote, describing a three-way contest in which both are close behind Chris Minns' minority Labor government. Writing in The Conversation, the assessment of the latest NSW Newspoll is that Labor is in a strong position because the split of the vote on the right works in the incumbent's favour under optional preferential voting.",
+            "links": [
+              {
+                "outlet": "Sydney Morning Herald",
+                "url": "https://www.smh.com.au/politics/nsw/coalition-one-nation-tied-on-preferences-in-three-horse-race-with-nsw-labor-20261210-p61l38.html"
+              },
+              {
+                "outlet": "The Conversation",
+                "url": "https://theconversation.com/labor-in-strong-position-in-nsw-newspoll-owing-to-optional-preferential-voting-298583"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Australia's youngest state government has been accused of focusing on culture wars over bread-and-butter issues in a new Australia Day dispute.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9405832/liberals-focus-on-culture-wars-in-new-aus-day-fight/"
+      },
+      {
+        "text": "The Australian reports Allan Fels is flagging his toll-review credentials with the new Victorian government.",
+        "outlet": "The Australian",
+        "url": "https://www.theaustralian.com.au/business/margin-call/allan-fels-flags-his-toll-review-credentials-with-new-victorian-government/news-story/c70c7c4fcbf834d7b86da9fbe38dd3dc"
+      }
+    ]
+  }
+}
