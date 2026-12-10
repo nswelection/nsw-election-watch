@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-11",
+  "nStories": 18,
+  "topLine": "NSW politics is dominated by a new Resolve poll showing the state's vote split three ways with One Nation on 25 per cent, prompting Premier Chris Minns to renew his call for independent costings of party policies ahead of the March election and, according to the Newcastle Herald's reporting, to acknowledge One Nation could end up in a coalition government. In policy, the government approved the state's first gas exploration licence in more than a decade, over an 8,800 sq km area in the far west, a decision environmental critics have condemned. Elsewhere the Minns government marked a run of infrastructure openings and starts, including a new acute services building at John Hunter Hospital.",
+  "briefing": {
+    "topLine": "NSW politics is dominated by a new Resolve poll showing the state's vote split three ways with One Nation on 25 per cent, prompting Premier Chris Minns to renew his call for independent costings of party policies ahead of the March election and, according to the Newcastle Herald's reporting, to acknowledge One Nation could end up in a coalition government. In policy, the government approved the state's first gas exploration licence in more than a decade, over an 8,800 sq km area in the far west, a decision environmental critics have condemned. Elsewhere the Minns government marked a run of infrastructure openings and starts, including a new acute services building at John Hunter Hospital.",
+    "localWatch": "The South Coast's health infrastructure is in focus, with a $7.5 million upgrade bringing a revamped cancer centre, CT scanner and X-ray machine into use at Milton Ulladulla Hospital, while Illawarra families are claiming a win on homebirth insurance after rallies in Wollongong. Locally, Kiama Council is weighing an unbudgeted annual cost of about $10,000 to widen notification of development applications, and the Illawarra Mercury highlights a century-old viaduct as a weak point on the South Coast rail line.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Comfort, privacy, and care: inside Milton Ulladulla's upgraded health facilities",
+            "summary": "The Milton Ulladulla Times reports a $7.5 million upgrade at Milton Ulladulla Hospital has overhauled the cancer centre and put a new CT scanner and X-ray machine into service.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "Milton Ulladulla Times",
+                "url": "https://www.ulladullatimes.com.au/story/9406444/milton-ulladulla-hospital-upgrades-cancer-care-and-imaging/"
+              }
+            ]
+          },
+          {
+            "headline": "Hundreds of Illawarra families rallied to save homebirths. Now the minister has backed down",
+            "summary": "Campaign group Better Births Illawarra has welcomed a backdown on homebirth insurance, the South Coast Register reports, following rallies held in Wollongong and in other parts of the country calling for birthing choices to be protected.",
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9406646/illawarra-mums-celebrate-government-backdown-on-homebirths/"
+              }
+            ]
+          },
+          {
+            "headline": "This 100-year-old viaduct is the weak link in the South Coast rail line",
+            "summary": "The Illawarra Mercury reports on a viaduct built in 1920 that it describes as the weak link in the South Coast rail line, noting that trains would stop running if the structure failed.",
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9324941/this-100-year-old-viaduct-is-the-weak-link-in-the-south-coast-rail-line/"
+              }
+            ]
+          },
+          {
+            "headline": "Kiama council needs $10k to tell residents about developments next door",
+            "summary": "A Kiama Council report puts the cost of extending written notices for development applications at an unbudgeted $9,300 to $11,250 a year, according to the Illawarra Mercury, with councillors set to debate the proposal.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9406131/kiama-council-to-debate-cost-of-wider-development-notices/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "'No time for fairy tales': Minns confirms One Nation could form coalition government",
+            "summary": "A new Resolve poll puts One Nation at 25 per cent in NSW, with the Newcastle Herald reporting Premier Chris Minns has renewed his call for independent costings of policies before the March election. The Australian reports the poll has the Coalition and One Nation level as Labor's primary vote falls, while the Canberra Times describes the state's vote as split three ways on who should form the next government.",
+            "tags": [
+              "POLLING"
+            ],
+            "links": [
+              {
+                "outlet": "Newcastle Herald",
+                "url": "https://www.newcastleherald.com.au/story/9406866/chris-minns-urges-policy-costings-as-one-nation-gains-in-nsw/"
+              },
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/breaking-news/coalition-and-one-nation-tie-as-nsw-labor-primary-vote-drops-in-new-poll/news-story/53895e47cf7d1d2e1e7a1939d2eb38c7"
+              },
+              {
+                "outlet": "The Canberra Times",
+                "url": "https://www.canberratimes.com.au/story/9406888/states-vote-split-in-three-with-election-months-away/"
+              }
+            ]
+          },
+          {
+            "headline": "'Sick of that': why this publican is taking on the major party machine",
+            "summary": "The Newcastle Herald reports that publican Luke Tilse is preparing to announce an independent run for the seat of Newcastle at the 2027 NSW election, taking on Labor incumbent Tim Crakanthorp.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "Newcastle Herald",
+                "url": "https://www.newcastleherald.com.au/story/9406248/luke-tilse-to-run-as-an-independent-for-newcastle-in-2027/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "First gas exploration licence in more than a decade approved by NSW government",
+            "summary": "Resources Minister Courtney Houssos announced the NSW government has granted Achilles Energy an exploration approval covering more than 8,800 sq km in the state's far west, Guardian Australia reports. It is the first such licence in more than a decade and a step the former Coalition government ruled out in 2021; critics quoted by the Guardian call it a \"major threat\" to land, water and communities.",
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government"
+              }
+            ]
+          },
+          {
+            "headline": "Santos gas project set to go ahead after Federal Court dismisses appeal",
+            "summary": "The ABC reports a Federal Court judge has dismissed an appeal by the Gomeroi people against Santos's $3.6 billion gas project in northern NSW, clearing the way for it to proceed.",
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268"
+              }
+            ]
+          },
+          {
+            "headline": "Minns Labor Government delivers new acute services building at John Hunter Hospital",
+            "summary": "The government says a seven-storey acute services building has opened at John Hunter Hospital, which it says will improve healthcare access for communities across Newcastle and the Hunter.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-delivers-new-acute-services-building-at-john-hunter-hospital"
+              }
+            ]
+          },
+          {
+            "headline": "$1.4 billion Fifteenth Avenue upgrade underway",
+            "summary": "Crews are on site to begin work on the $1.4 billion Fifteenth Avenue upgrade, which the government describes as one of Western Sydney's biggest road projects.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/14-billion-fifteenth-avenue-upgrade-underway"
+              }
+            ]
+          },
+          {
+            "headline": "Richmond River High rebuild underway",
+            "summary": "The government says construction has started on a flood-resilient rebuild of the Richmond River High Campus at North Lismore.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/richmond-river-high-rebuild-starts"
+              }
+            ]
+          },
+          {
+            "headline": "Fears of a volatile bushfire season after Sydney 'wake-up call'",
+            "summary": "The RFS commissioner has warned of elevated fire danger right across NSW next week, with temperatures forecast in the 40s on Sunday and Monday, the ABC reports.",
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458"
+              }
+            ]
+          },
+          {
+            "headline": "'Never too young': Social cohesion programs ramp up in NSW schools",
+            "summary": "The ABC reports NSW classrooms are expanding programs addressing racism and discrimination as pressure on social cohesion continues.",
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-10/nsw-social-cohesion-programs-in-schools-bondi-attack-anniversary/107476410"
+              }
+            ]
+          },
+          {
+            "headline": "Axed: Proud family sawmill chopped by NSW Labor",
+            "summary": "The Daily Telegraph reports on the impact of the Minns government ending native timber harvesting on a family sawmill and jobs at Narrandera. Only the headline was available for this item.",
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/dubbo/dozens-of-narrandera-jobs-under-threat-as-minns-government-axes-native-timber-harvesting/news-story/06d7061b9ab406d34a1ae5a3f1fe3ece"
+              }
+            ]
+          },
+          {
+            "headline": "Landholders not out of the woods as decision hits 600 day mark",
+            "summary": "The Daily Telegraph reports a NSW Scientific Committee decision affecting landholders has been delayed amid an ongoing conservation assessment. Only the headline was available for this item.",
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/dubbo/nsw-scientific-committee-delays-crucial-malleebroombush-decision-amid-ongoing-conservation-assessment/news-story/32f928027f59910a7ca75a766fdd5783"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "UOW ICAC hearing: The witness list, who's who, and how we got to this point",
+            "summary": "The Illawarra Mercury has published a timeline and explainer on ICAC's Operation Scandi public hearing, which it says investigates certain University of Wollongong staff, including at the most senior levels. No findings have been made.",
+            "tags": [
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9285751/uow-icac-inquiry-explainer-how-we-got-to-this-point-whos-who/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "I'll take the blame if we lose power: Minns in candid interview",
+            "commentator": "The Daily Telegraph",
+            "summary": "The Daily Telegraph reports on an interview with Premier Chris Minns, headlined with his statement that he would take the blame if Labor loses power. Only the headline was available for this item.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/premier-chris-minns-in-telegraph-power-100-ill-take-the-blame-if-we-lose-power/news-story/1dc85cf99754de0fe57fb76f38606f32"
+              }
+            ]
+          },
+          {
+            "headline": "One Nation's dilemma: Insiders or outsiders?",
+            "commentator": "The Daily Telegraph (opinion)",
+            "summary": "A Daily Telegraph opinion piece considers whether One Nation should position itself as an insider or outsider force. Only the headline was available for this item.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/opinion/one-nations-dilemma-insiders-or-outsiders/news-story/38b28d10ab0bf1b885e01335c9f6e4f1"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Crikey examines relations between the Greens and the Victorian Socialists after the Victorian election, noting the two are friendly despite competing for the same left-wing voters.",
+        "outlet": "Crikey",
+        "url": "https://www.crikey.com.au/2026/12/10/greens-victorian-socialists-labor-state-election-results/"
+      },
+      {
+        "text": "The ABC reports pressure on Anthony Albanese over a tax on gas exports is growing, with a Labor MP breaking ranks on an issue that also runs through NSW gas politics.",
+        "outlet": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-10/gas-tax-pressure-labor-mp-breaks-ranks/107480540"
+      },
+      {
+        "text": "A High Court ruling clears the way for the demolition of 44 public housing blocks, with residents urging the state government to scrap the inherited plans.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9406684/mega-public-housing-demolition-can-proceed-high-court/"
+      }
+    ]
+  }
+}
