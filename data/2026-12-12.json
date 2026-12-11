@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-12",
+  "nStories": 13,
+  "topLine": "With the state election drawing near, The Guardian reports the NSW Liberals under Kellie Sloane are claiming momentum but facing departing MPs and a shortage of money. Locally, planning dominated: hundreds of Kiama residents rallied against taller apartment buildings on the same day the government's Illawarra Shoalhaven Plan set out targets for 117,000 new homes over 20 years. The Minns government also used the day for a run of service announcements on police, firefighters, schools and community sport grants.",
+  "briefing": {
+    "topLine": "With the state election drawing near, The Guardian reports the NSW Liberals under Kellie Sloane are claiming momentum but facing departing MPs and a shortage of money. Locally, planning dominated: hundreds of Kiama residents rallied against taller apartment buildings on the same day the government's Illawarra Shoalhaven Plan set out targets for 117,000 new homes over 20 years. The Minns government also used the day for a run of service announcements on police, firefighters, schools and community sport grants.",
+    "localWatch": "Housing density is the live local issue, with an 11-storey proposal driving a street protest in Kiama while the state's new Illawarra Shoalhaven Plan maps out 117,000 homes and 101,000 jobs across the region over two decades. Kiama's mayor has also published a year-in-review flagging that the council's finances still have further to go.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "'Devastated': Kiama residents take to the streets to fight high-rises in their town",
+            "summary": "The Illawarra Mercury reports that Kiama residents rallied in the town centre against rising apartment building heights, with an 11-storey proposal described as a tipping point for the coastal community.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9407196/kiama-cbd-rally-to-protest-rising-apartment-building-heights/?src=rss"
+              }
+            ]
+          },
+          {
+            "headline": "Decades of development coming for Wollongong, says NSW govt report",
+            "summary": "According to the Illawarra Mercury, a NSW government report, the Illawarra Shoalhaven Plan, sets out how the government intends to meet demand for 117,000 new homes and 101,000 jobs across the region over the next 20 years.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9407173/illawarra-shoalhaven-plan-targets-117000-homes-over-20-years/"
+              }
+            ]
+          },
+          {
+            "headline": "Mayor’s update: Recapping 2026 and looking ahead to next year",
+            "summary": "In a council update, the Kiama mayor reviews the year and says that while the council has made progress, there is still some distance to go before its future can be considered secure.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Kiama Council",
+                "url": "https://www.kiama.nsw.gov.au/Council/News/Mayor%E2%80%99s-update-Recapping-2026-and-looking-ahead-to-next-year"
+              }
+            ]
+          },
+          {
+            "headline": "The plan to add a $128 million extension to Wollongong Private Hospital",
+            "summary": "The Illawarra Mercury reports a developer has lodged an application for a 12-storey, $128 million extension to Wollongong Private Hospital that would include a new emergency department.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9236402/new-plan-to-add-128m-extension-to-wollongong-private-hospital/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": []
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Military rifles and a crackdown on dissent: how policing changed after Bondi",
+            "summary": "The Guardian reports that a new NSW police unit equipped with long-range weapons is now patrolling crowded places, a change it says has drawn objections from civil liberties leaders. The paper traces the shift to the response to the Bondi attack of 14 December 2025, in which it reports 15 people were killed.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/12/how-policing-changed-after-bondi-terror-attack-rifles-australia-special-unit-officers-ntwnfb"
+              }
+            ]
+          },
+          {
+            "headline": "277 new police officers graduate as Bondi responders receive highest policing honour",
+            "summary": "The NSW government says 277 new probationary constables have joined the frontline, which it frames as part of its effort to rebuild the NSW Police Force. The announcement also marks the state's highest policing honour going to officers who responded at Bondi.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/277-new-police-officers-graduate-as-bondi-responders-receive-highest-policing-honour"
+              }
+            ]
+          },
+          {
+            "headline": "Minns Labor Government delivers record number of firefighting recruits",
+            "summary": "The government says Fire and Rescue NSW has had a record recruitment year, with close to 800 people joining the service.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-delivers-record-number-of-firefighting-recruits"
+              }
+            ]
+          },
+          {
+            "headline": "Minns Labor Government delivers $4.4 million boost for community sport",
+            "summary": "The government has announced $4.4 million in grants for 572 community sport projects across NSW, which it says will support participation and local clubs.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/departments-and-agencies/office-of-sport/news-media/minns-labor-government-delivers-44-million-boost-for-community-sport"
+              }
+            ]
+          },
+          {
+            "headline": "Mid-Year Economic and Fiscal Outlook",
+            "summary": "A NSW government release responds to the Mid-Year Economic and Fiscal Outlook, stating that every government has a part to play in the fight against inflation.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/mid-year-economic-and-fiscal-outlook"
+              }
+            ]
+          },
+          {
+            "headline": "The issues with taxis that have pushed Cassie towards a different option",
+            "summary": "The Illawarra Mercury reports on a push to widen the NSW subsidy that helps people with disability meet transport costs so it can also be used for rideshare services.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9404297/wollongong-woman-backs-rideshare-access-to-nsw-taxi-subsidy/?src=rss"
+              }
+            ]
+          },
+          {
+            "headline": "Minns Labor Government breaks ground on new Googong primary school as high school enrolments surge",
+            "summary": "Construction has begun on a new public primary school and long day care centre at Googong, with the government noting Googong High School is due to take its first students next year.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-breaks-ground-on-new-googong-primary-school-as-high-school-enrolments-surge"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "The councils turning to tree detectives to fight back against illegal clearing along the harbour",
+            "summary": "The Sydney Morning Herald reports the NSW government has introduced substantial civil penalties making it easier to pursue illegal tree clearing, and that councils plan to use the new powers alongside dedicated enforcement officers and technology.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Sydney Morning Herald",
+                "url": "https://www.smh.com.au/environment/conservation/the-councils-turning-to-tree-detectives-to-fight-back-against-illegal-clearing-along-the-harbour-20261212-p619n6.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
+            "commentator": "The Guardian",
+            "summary": "The Guardian assesses the state of the NSW Liberals with what it describes as 100 days until the state election, reporting that leader Kellie Sloane says momentum is building for the party. The piece argues this sits against an exodus of MPs and a serious shortage of money.",
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Ben Raue's Tally Room is liveblogging the Victorian preference distribution, reporting three-candidate-preferred figures from the seat of Eureka.",
+        "outlet": "The Tally Room",
+        "url": "https://www.tallyroom.com.au/69309/comment-page-1"
+      },
+      {
+        "text": "The AFR reports Labor's review of its Victorian election loss, by Paul Erickson and Kate Ellis, will examine the party's 12 years in office rather than just the campaign.",
+        "outlet": "AFR",
+        "url": "https://www.afr.com/politics/review-of-labor-s-election-disaster-will-include-andrews-allan-20261211-p61lo9"
+      }
+    ]
+  }
+}
