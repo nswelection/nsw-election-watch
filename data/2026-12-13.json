@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-13",
+  "nStories": 7,
+  "topLine": "A quiet day in NSW state politics, dominated by a year-on reckoning with the Bondi Beach attack and a handful of funding and regulatory stories. The Sydney Morning Herald reports on government work to reduce catastrophic flood risk in the Hawkesbury-Nepean Valley, while the Daily Telegraph reports Liberal leader Kellie Sloane faces a widening field of election opponents. Interstate, the ABC reports the Victorian Coalition has now confirmed 73 of the 88 lower house seats.",
+  "briefing": {
+    "topLine": "A quiet day in NSW state politics, dominated by a year-on reckoning with the Bondi Beach attack and a handful of funding and regulatory stories. The Sydney Morning Herald reports on government work to reduce catastrophic flood risk in the Hawkesbury-Nepean Valley, while the Daily Telegraph reports Liberal leader Kellie Sloane faces a widening field of election opponents. Interstate, the ABC reports the Victorian Coalition has now confirmed 73 of the 88 lower house seats.",
+    "localWatch": "",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "One Nation not Kellie Sloane’s only election opponent",
+            "summary": "The Daily Telegraph reports that One Nation is not the only electoral threat facing NSW Liberal leader Kellie Sloane, with its report pointing to Climate 200 preparing to back up to eight candidates. Only the headline and article link were available, so no further detail is reported here.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/libs-under-siege-as-climate-200-prepare-to-back-up-to-eight-candidates/news-story/bd1f403518c3217b458e860e4ae8c8e7"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "‘No single solution’: The secret plan to tackle Sydney’s risk of catastrophic floods",
+            "summary": "The Sydney Morning Herald reports on government work to find ways of protecting communities in the Hawkesbury-Nepean Valley from inundation, prompted by successive floods. The report indicates there is no single fix under consideration.",
+            "links": [
+              {
+                "outlet": "The Sydney Morning Herald",
+                "url": "https://www.smh.com.au/politics/nsw/no-single-solution-the-secret-plan-to-tackle-sydney-s-risk-of-catastrophic-floods-20261213-p61kp7.html"
+              }
+            ]
+          },
+          {
+            "headline": "NSW MP told to find a way forward for respite centre without business case",
+            "summary": "The ABC reports that construction has finished on a respite centre at Queanbeyan for people aged 18 to 60 with terminal or chronic illness, but the facility cannot open. According to the report, a local MP has been told to find a way forward without a business case.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-12/queanbeyan-respite-centre-completed-but-unable-to-operate/107491650"
+              }
+            ]
+          },
+          {
+            "headline": "‘Dire consequences’: Call for $6m swim lesson funding to be reinstated",
+            "summary": "The Daily Telegraph reports that Royal Life Saving NSW is calling for $6 million in swimming lesson funding to be restored ahead of summer, warning of serious consequences if it is not. Only the headline and link were available for this item.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/royal-life-saving-nsw-demands-6-million-swim-funding-return-ahead-of-summer/news-story/c8b7c6fbe2ade62675eddfb2347fa6fe"
+              }
+            ]
+          },
+          {
+            "headline": "NSW Opposition Leader Kellie Sloane recalls heartbreaking Bondi attack moment as she warns ‘nothing has changed’",
+            "summary": "7NEWS reports that NSW Opposition Leader Kellie Sloane has recalled a moment from the Bondi Beach attack and warned that “nothing has changed” in the year since. The outlet quotes her saying the situation makes her “incredibly angry”.",
+            "links": [
+              {
+                "outlet": "7NEWS",
+                "url": "https://7news.com.au/news/bondi-beach-shooting/nsw-opposition-leader-kellie-sloane-recalls-heartbreaking-bondi-attack-moment-as-she-warns-nothing-has-changed-c-23290304"
+              }
+            ]
+          },
+          {
+            "headline": "Regulator suspends learning centre for 'unacceptable risks' to children",
+            "summary": "The ABC reports that the NSW independent regulator has suspended a Wollongong early learning centre for three months, citing what it described as serious concerns about children's safety.",
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-12/little-scholars-academy-child-safety-risk-suspension/107483838"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "Privacy, child safety chief concerns behind call to ban 'creepy' smartglasses",
+            "summary": "The Illawarra Mercury reports that Wollongong councillor Jess Whittaker has tabled a motion to ban camera-equipped smart glasses from council facilities, with privacy and child safety cited as the main concerns driving the push.",
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9351292/wollongong-cr-jess-whittaker-tables-motion-to-ban-smart-glasses/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": []
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Victoria: the ABC reports the Coalition has confirmed 73 seats in the 88-member Legislative Assembly after two further Liberal wins, with three seats still in doubt.",
+        "outlet": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222"
+      },
+      {
+        "text": "Tasmania: MPs have joined a last-ditch plea against what they call a stadium \"blank cheque\" as the state government prepares to sign a final construction contract for its proposed AFL stadium within days.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9407888/mps-join-last-ditch-plea-to-stop-stadium-blank-cheque/"
+      }
+    ]
+  }
+}
