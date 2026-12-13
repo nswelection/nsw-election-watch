@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-14",
+  "nStories": 9,
+  "topLine": "With the NSW election about 90 days away, the campaign framing is sharpening: 7NEWS asks whether Labor's defeat in Victoria should worry Premier Chris Minns, while The Australian reports unions are preparing to target One Nation over its pledge to cut the public service. The first anniversary of the Bondi attack also shaped the day's politics, with The Australian reporting a push for the national anthem to be made compulsory in NSW schools and publishing a commentary piece by Mr Minns. In policy, a ban on so-called \"pocket pokies\" has been paused after legal action, and advocates have renewed calls for year-round drug checking in NSW after two deaths at a Sydney music festival.",
+  "briefing": {
+    "topLine": "With the NSW election about 90 days away, the campaign framing is sharpening: 7NEWS asks whether Labor's defeat in Victoria should worry Premier Chris Minns, while The Australian reports unions are preparing to target One Nation over its pledge to cut the public service. The first anniversary of the Bondi attack also shaped the day's politics, with The Australian reporting a push for the national anthem to be made compulsory in NSW schools and publishing a commentary piece by Mr Minns. In policy, a ban on so-called \"pocket pokies\" has been paused after legal action, and advocates have renewed calls for year-round drug checking in NSW after two deaths at a Sydney music festival.",
+    "localWatch": "Nothing today turned directly on Kiama or the Shoalhaven, but the South Coast Register reports a developer has cut planned affordable homes at Wollongong's Keira Place from 84 to 17 — a test of how affordable-housing commitments are enforced across the Illawarra.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "We need to hold developers to their promises on affordable housing in the Illawarra",
+            "summary": "The South Coast Register reports that Urban Property Group has reduced the number of affordable homes planned for stage two of Wollongong's Keira Place development from 84 to 17. The piece argues developers should be held to their affordable housing commitments in the Illawarra.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9406850/keira-place-affordable-housing-plans-cut-from-84-homes-to-17/"
+              }
+            ]
+          },
+          {
+            "headline": "Blame game over at Illawarra beach as lifesavers get water back on for heatwave",
+            "summary": "The Illawarra Mercury reports that a burst water main at Stanwell Park left the surf club without drinking water or toilets, with the council and Sydney Water each attributing responsibility to the other. The outlet reports water has since been restored ahead of the heatwave.",
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9402124/stanwell-park-water-main-bursts-leaving-surf-club-without-toilets/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "Unions to target One Nation’s vow on public service cuts",
+            "summary": "The Australian reports that unions plan to campaign against One Nation over the party's commitment to cut the public service in NSW.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/new-south-wales/unions-to-target-one-nation-over-public-service-cuts-in-nsw/news-story/27fa9f25931b93dd6096ff17a01be352"
+              }
+            ]
+          },
+          {
+            "headline": "Labor hid Army base sale before election: Coalition",
+            "summary": "The Daily Telegraph reports that the Coalition has accused Labor of withholding plans for a sale of the Victoria Barracks site ahead of the election. The claim is an allegation by the Coalition as reported by the outlet; no response is recorded in the material supplied.",
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/coalition-accuses-labor-of-hiding-victoria-barracks-fire-sale-plans-before-election/news-story/c40799fb09818ddb0808deaaa2040ddc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "State push for national anthem to be mandatory in schools",
+            "summary": "The Australian reports that Kellie Sloane is pushing for the national anthem to be made mandatory in NSW schools following the Bondi terror attack.",
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/kellie-sloane-pushes-mandatory-national-anthem-in-nsw-schools-after-bondi-terror-attack/news-story/c2b741829964ede91d584a2fcc104b39"
+              }
+            ]
+          },
+          {
+            "headline": "'Anti-free trade' gambling reforms paused after lawsuit",
+            "summary": "The Illawarra Mercury reports that a ban on so-called \"pocket pokies\" is being halted after a major lottery operator launched legal action, arguing the laws are unconstitutional.",
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9408295/anti-free-trade-gambling-reforms-paused-after-lawsuit/"
+              }
+            ]
+          },
+          {
+            "headline": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
+            "summary": "Guardian Australia reports that two men have died and three other young people are in hospital after the Epik dance music festival in Sydney, according to police, with officers called to Westmead hospital about 1am on Sunday after a 22-year-old man was taken there. The report says harm minimisation advocates are calling for year-round drug-checking services in NSW amid warnings about extreme heat and dangerous new drugs. The South Coast Register carries a wire report of the same deaths and an accompanying summer drug warning.",
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney"
+              },
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9407985/summer-drug-warning-as-festival-overdoses-kill-two/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Labor was crushed in Victoria. So should Chris Minns be nervous as NSW gears up for an election campaign?",
+            "commentator": "7NEWS",
+            "summary": "7NEWS examines whether Labor's heavy defeat in Victoria carries warnings for Chris Minns, noting there are 90 days until NSW voters go to the polls and setting out the factors it expects to shape the result.",
+            "links": [
+              {
+                "outlet": "7NEWS",
+                "url": "https://7news.com.au/politics/politics-election-nsw/labor-was-crushed-in-victoria-so-should-chris-minns-be-nervous-as-nsw-gears-up-for-an-election-campaign-c-23274524"
+              }
+            ]
+          },
+          {
+            "headline": "Commentary Chris Minns: After Bondi, we must all light the candle and fight the darkness",
+            "commentator": "Chris Minns (NSW Premier)",
+            "summary": "In a commentary piece for The Australian marking a year since the Bondi attack, Premier Chris Minns writes that the response should be to \"light the candle\" against darkness. The piece is the Premier's own opinion.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/commentary/we-must-all-light-the-candle-and-fight-the-darkness/news-story/1b0b4f1d2f187775e316754b77a1b909"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Victoria's state election result is being used as a reference point for how NSW Labor's 2027 campaign may unfold, 7NEWS reports.",
+        "outlet": "7NEWS",
+        "url": "https://7news.com.au/politics/politics-election-nsw/labor-was-crushed-in-victoria-so-should-chris-minns-be-nervous-as-nsw-gears-up-for-an-election-campaign-c-23274524"
+      }
+    ]
+  }
+}
