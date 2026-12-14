@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-15",
+  "nStories": 13,
+  "topLine": "Two new state polls, reported by The Poll Bludger, put the Minns Labor government in a reasonable but not commanding position three months out from the 13 March election. The Sydney Morning Herald reports that SafeWork NSW stopped proactively monitoring collapsed developer Bathla despite hundreds of safety warnings, while the government marked the first anniversary of the Bondi Beach attack and set out its legislative and policing response. Locally, the Greens named their Kiama candidate and Kiama Council prepared to consider an organisational reform plan that may include job cuts.",
+  "briefing": {
+    "topLine": "Two new state polls, reported by The Poll Bludger, put the Minns Labor government in a reasonable but not commanding position three months out from the 13 March election. The Sydney Morning Herald reports that SafeWork NSW stopped proactively monitoring collapsed developer Bathla despite hundreds of safety warnings, while the government marked the first anniversary of the Bondi Beach attack and set out its legislative and policing response. Locally, the Greens named their Kiama candidate and Kiama Council prepared to consider an organisational reform plan that may include job cuts.",
+    "localWatch": "The Greens have a declared candidate in Kiama, Tonia Gray, for the 13 March state election. Kiama Council meets this week on a reform program aimed at long-term financial sustainability that councillors are told could include cuts to senior management.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Greens announce former Shoalhaven councillor to contest Kiama in March poll",
+            "summary": "The South Coast Register reports the Greens have preselected Tonia Gray, a former Shoalhaven councillor, as their candidate for Kiama at the 13 March state election. The paper reports she says she wants local voices heard in investment decisions.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9408473/greens-name-tonia-gray-as-kiama-candidate-for-state-election/"
+              }
+            ]
+          },
+          {
+            "headline": "Two weeks before Christmas Kiama Council flags job cuts",
+            "summary": "Kiama councillors will consider a reform plan that, according to the Illawarra Mercury, includes possible cuts to senior management as the council works to balance its budget. Kiama Council says the Organisational Reform Program report goes to Tuesday's December ordinary meeting and is designed to improve long-term financial sustainability.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9408839/kiama-council-to-weigh-job-cuts-in-bid-to-balance-budget/"
+              },
+              {
+                "outlet": "Kiama Council",
+                "url": "https://www.kiama.nsw.gov.au/Council/News/Council-to-consider-Organisational-Reform-Program"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": []
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "‘Before someone dies’: Collapsed Sydney developer racked up 306 safety warnings",
+            "summary": "The Sydney Morning Herald reports that SafeWork NSW ceased proactive monitoring of the now-collapsed developer Bathla despite hundreds of warnings and a worker falling from scaffolding, and reports allegations that an injured migrant worker was paid $800 in cash. Separately, The Australian reports the NSW government rejected a proposed buy-up of Bathla stock on grounds of location and cost.",
+            "tags": [
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "Sydney Morning Herald",
+                "url": "https://www.smh.com.au/politics/nsw/before-someone-dies-collapsed-sydney-developer-racked-up-306-safety-warnings-20261215-p61mb4.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+              },
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/business/property/nsw-government-rejected-bathla-buyup-over-location-and-cost/news-story/5a72a524480ee67603696abfb835dd77"
+              }
+            ]
+          },
+          {
+            "headline": "NSW loses bid to appeal strip-searching ruling – now lawyers say thousands more are owed compensation",
+            "summary": "The Guardian reports the NSW Court of Appeal has rejected the state's application to appeal parts of a successful class action alleging police unlawfully strip-searched festival-goers, in a case involving a woman searched at Splendour in the Grass in 2018. Class action lawyers say the state should compensate thousands of young people for what they describe as systemic wrongdoing.",
+            "tags": [
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/14/nsw-loses-bid-to-appeal-strip-searching-ruling-now-lawyers-say-thousands-more-are-owed-compensation-ntwnfb"
+              }
+            ]
+          },
+          {
+            "headline": "New South Wales remembers Bondi one year on",
+            "summary": "The NSW government marked one year since the attack at Bondi Beach, which it describes as an antisemitic terrorist attack and one of the country's darkest days. In a 7NEWS interview, Premier Chris Minns discussed the government's response, including legislation against racial incitement, police operations involving long-range rifles and restrictions on protests outside religious organisations. The Australian reports the Premier's commitments to the Jewish community.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/new-south-wales-remembers-bondi-one-year-on"
+              },
+              {
+                "outlet": "7NEWS",
+                "url": "https://7news.com.au/video/news/nsw-premier-chris-minns-discusses-governments-response-to-bondi-bc-6409661644112"
+              },
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/politics/our-hearts-are-heavy-but-there-is-work-todo-nsw-premier-chris-minnss-vow-to-shaken-jewish-community/news-story/55a413162fa765e701367e00ef03f8cc"
+              }
+            ]
+          },
+          {
+            "headline": "New Wyong car park opens ahead of major construction in the town centre",
+            "summary": "The government says a new car park on Ithome Street has opened in Wyong as preparation continues for the $488 million Pacific Highway upgrade through the town centre.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/new-wyong-car-park-opens"
+              }
+            ]
+          },
+          {
+            "headline": "$3 million investment for Forestville sporting facilities",
+            "summary": "The government announced a $1 million grant to Northern Beaches Council towards a $3 million renewal of sporting and recreational facilities at Forestville War Memorial Playing Fields.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/3-million-investment-forestville-sporting-facilities"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "Fire safety fears at apartments prompts Shellharbour council to step in",
+            "summary": "The South Coast Register reports Shellharbour council has given notice that it intends to issue a fire safety order for an apartment block following an inspection by Fire and Rescue NSW.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9407238/council-acts-on-fire-safety-at-shellharbour-apartment-block/"
+              }
+            ]
+          },
+          {
+            "headline": "City councillors say yes to MacCabe Park, Thirroul skate park prices",
+            "summary": "The Illawarra Mercury reports Wollongong councillors have approved costings for works at MacCabe Park and the Thirroul skate park, with design work to begin soon.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9409087/city-councillors-say-yes-to-maccabe-park-thirroul-skate-park-prices/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "New South Wales polls: Resolve Strategic and Roy Morgan",
+            "commentator": "William Bowe (The Poll Bludger)",
+            "summary": "William Bowe writes that two new NSW state polls, from Resolve Strategic and Roy Morgan, show the Labor government travelling better than the Victorian Labor government did late in its term, though short of where it would like to be heading into March.",
+            "tags": [
+              "POLLING",
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "The Poll Bludger",
+                "url": "https://www.pollbludger.net/2026/12/15/new-south-wales-polls-resolve-strategic-and-roy-morgan/?utm_source=rss&utm_medium=rss&utm_campaign=new-south-wales-polls-resolve-strategic-and-roy-morgan"
+              }
+            ]
+          },
+          {
+            "headline": "What a trip to Sweden can tell us about Newcastle's fair share",
+            "commentator": "Newcastle Herald column",
+            "summary": "Ahead of the March state election, a Newcastle Herald column argues that ministerial visits and newly announced projects do not guarantee Hunter voters will stick with Labor.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "Newcastle Herald",
+                "url": "https://www.newcastleherald.com.au/story/9408006/nsw-election-why-labor-cant-take-the-hunter-for-granted/"
+              }
+            ]
+          },
+          {
+            "headline": "House prices are falling. So why are voters still angry?",
+            "commentator": "Crispin Hull",
+            "summary": "In a column carried by the South Coast Register, Crispin Hull argues that negative gearing and the capital gains tax discount drove investor demand and made Australia's housing crisis worse.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9408362/crispin-hull-john-howards-tax-legacy-and-australias-housing-crisis/"
+              }
+            ]
+          },
+          {
+            "headline": "‘Need a circuit breaker’: MPs take aim at Albo over ‘disastrous’ poll",
+            "commentator": "The Daily Telegraph",
+            "summary": "The Daily Telegraph reports that federal Labor MPs have criticised the Prime Minister over a poll result the paper describes as disastrous. Only the headline was available to us.",
+            "tags": [
+              "POLLING"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/disaster-of-a-poll-is-all-on-the-pm-labor-mps-take-aim-at-albo/news-story/58f2a79d829cdf56a869e43e4d4dce4a"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Ben Raue revisits the Victorian Legislative Council count now that all lower house seats are decided, setting out which upper house seats remain in play — a useful reminder of how slowly multi-member counts resolve.",
+        "outlet": "The Tally Room",
+        "url": "https://www.tallyroom.com.au/69375"
+      }
+    ]
+  }
+}
