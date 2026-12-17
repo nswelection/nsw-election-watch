@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-18",
+  "nStories": 14,
+  "topLine": "The day's dominant NSW story close to home is the fight over State Significant Development status for apartment towers in Kiama and Gerringong, with the mayor and most Kiama councillors publicly opposing the proposals. In Macquarie Street, timber industry workers brought a truck convoy to state parliament to protest the government's logging decision, while The Australian reports the 2027 NSW election race is warming up. Elsewhere in government, Legal Aid NSW disclosed a cyber attack and the Early Learning Commission suspended an Illawarra preschool.",
+  "briefing": {
+    "topLine": "The day's dominant NSW story close to home is the fight over State Significant Development status for apartment towers in Kiama and Gerringong, with the mayor and most Kiama councillors publicly opposing the proposals. In Macquarie Street, timber industry workers brought a truck convoy to state parliament to protest the government's logging decision, while The Australian reports the 2027 NSW election race is warming up. Elsewhere in government, Legal Aid NSW disclosed a cyber attack and the Early Learning Commission suspended an Illawarra preschool.",
+    "localWatch": "Kiama's council leadership has set itself against the Housing Delivery Authority's State Significant Development pathway for high-rises in Kiama and Gerringong, neither of which has been approved — a planning fight likely to shape the Kiama contest in 2027. Council has also pushed its decision on transferring four holiday parks out to May 2027, and the South Coast Register has published a rundown of who is running across five Illawarra seats, including a Kiama councillor seeking a move to state politics.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Kiama councillors call out govt on high-rise plans for the town",
+            "summary": "Seven of Kiama's nine councillors have come out against State Significant Development status being applied to proposed apartment buildings in Kiama and Gerringong, the Illawarra Mercury reports. The Mercury reports the plans are for up to 11 storeys at Kiama and seven at Gerringong, and that neither project has been approved. In a joint statement, Mayor Cameron McDonald and a majority of councillors said they oppose the proposals announced by the NSW Government's Housing Delivery Authority.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9410971/kiama-councillors-oppose-two-proposed-apartment-high-rises/"
+              },
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9399304/kiama-and-gerringong-unit-plans-gain-state-significant-status/"
+              },
+              {
+                "outlet": "Kiama Council",
+                "url": "https://www.kiama.nsw.gov.au/Council/News/Joint-Councillor-statement-opposing-State-Significant-Development-proposals"
+              }
+            ]
+          },
+          {
+            "headline": "Kiama councillor looks to make the leap the state politics",
+            "summary": "The South Coast Register has published an updated guide to who is contesting five Illawarra seats at next year's NSW election, reporting that a Kiama councillor is seeking to move into state politics.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9368338/what-illawarra-voters-need-to-know-ahead-of-the-2027-nsw-election/?src=rss"
+              }
+            ]
+          },
+          {
+            "headline": "Kiama Council delays an answer on a financial lifeline for months",
+            "summary": "Kiama Council has deferred a decision on transferring four holiday parks to Reflections Holidays until its May 2027 meeting, according to the Illawarra Mercury and a council announcement. The Mercury frames the proposed transfer as a financial lifeline for the council.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9411354/kiama-council-delays-holiday-park-transfer-decision-to-2027/"
+              },
+              {
+                "outlet": "Kiama Council",
+                "url": "https://www.kiama.nsw.gov.au/Council/News/Council-defers-decision-on-Reflections-holiday-parks-proposal"
+              }
+            ]
+          },
+          {
+            "headline": "Bamarang to Milton - Water Trunk Main Extension",
+            "summary": "Shoalhaven City Council has published details of its Bamarang to Milton water trunk main extension, which the council says is intended to improve water security and supply reliability across the southern Shoalhaven and support regional growth.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Shoalhaven City Council",
+                "url": "https://www.shoalhaven.nsw.gov.au/Council/Projects-and-works/Major-projects/Bamarang-to-Milton-Water-Trunk-Main-Extension"
+              }
+            ]
+          },
+          {
+            "headline": "All is fair in love and pour: NIMBYS bitter after pub wins late-night trading stoush",
+            "summary": "The Daily Telegraph reports that a Huskisson hotel has won a dispute over late-night trading, with objectors raising concerns about noise. Only the headline was available for this item.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/thesouthcoastnews/huskisson-hotel-wins-latenight-trading-fight-leaving-nimbys-with-bitter-taste-over-noise-pollution-fear/news-story/70c540093411fbd1e35a0fc49f58ea54"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "Labor’s next test fast approaching as NSW state election race heats up",
+            "summary": "The Australian reports, in a video item, that the contest ahead of the NSW state election is intensifying and that Labor faces a further test. No further detail was available in the supplied text.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/politics/labors-next-test-fast-approaching-as-nsw-state-election-race-heats-up/video/5f550b08b1cd1f2477bfd92b89be89f8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Timber workers hit the streets for logging protest",
+            "summary": "The Illawarra Mercury reports timber workers sounded horns from heavy vehicles outside a state parliament in protest at the government's latest decision. The Daily Telegraph reports the convoy and a rally by hundreds of timber industry workers were directed against a NSW logging ban; only headlines were available from those reports.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9411501/timber-workers-hit-the-streets-for-logging-protest/"
+              },
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/timber-truck-convoy-sounds-the-horns-against-nsw-logging-ban-in-noisy-protest-outside-parliament-house/news-story/159fbd221052315229737a61fe07b749"
+              },
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/hundreds-of-timber-industry-workers-rally-against-nsw-logging-ban/news-story/c7cb603bdc68661167b5fad2ee53de1f"
+              }
+            ]
+          },
+          {
+            "headline": "Legal Aid NSW struck by cyber attack",
+            "summary": "Legal Aid NSW chief executive Monique Hitter has outlined a hack of the service's systems in a video interview carried by The Canberra Times via AAP.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Canberra Times",
+                "url": "https://www.canberratimes.com.au/video/politics/xc60dxi/legal-aid-nsw-struck-by-cyber-attack/"
+              }
+            ]
+          },
+          {
+            "headline": "Early learning watchdog suspends Fairy Meadow preschool after girl seriously injured",
+            "summary": "The NSW Early Learning Commission has suspended the preschool at Fairy Meadow Public School for three months after a girl suffered serious head injuries, the Illawarra Mercury reports.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9411338/fairy-meadow-preschool-suspended-after-child-seriously-injured/?src=rss"
+              }
+            ]
+          },
+          {
+            "headline": "100 residents a week flooding Camden with council saying it “urgently” needs a new train station",
+            "summary": "The Daily Telegraph reports a dispute over Sydney rail funding, with Camden council arguing population growth means it urgently needs a new train station. Only the headline was available.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/sydney-rail-war-west-demands-cash-set-aside-for-new-east-station/news-story/08c17f3a5d6b1eab5b4393ceba9c163a"
+              }
+            ]
+          },
+          {
+            "headline": "$440 Million Garfield Road East Upgrade underway",
+            "summary": "The NSW Government says construction has begun on a $440 million upgrade of Garfield Road East, a corridor in Sydney's north-west.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/garfield-road-east-upgrade-moving-ahead"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "COUNCIL BRIEFS: Outcomes from the December Ordinary Council Meeting",
+            "summary": "Clarence Valley Council has published the outcomes of its final ordinary meeting for 2026, held in Grafton on Thursday, which the council says wrapped up in about 30 minutes.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Clarence Valley Council",
+                "url": "https://www.clarence.nsw.gov.au/News-articles/Outcomes-from-the-December-Ordinary-Council-Meeting"
+              }
+            ]
+          },
+          {
+            "headline": "THE CANLEYS ARE HERE TO STAY",
+            "summary": "Fairfield City Council reports that Canley Vale and Canley Heights have been made permanent Special Entertainment Precincts, marked with two street parties, as part of its push to build the areas as Western Sydney night-time destinations.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Fairfield City Council",
+                "url": "https://www.fairfieldcity.nsw.gov.au/News/The-Canleys-Post-Event"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Some say One Nation’s support base has peaked. I’m not one of them",
+            "commentator": "The Sydney Morning Herald (author not supplied)",
+            "summary": "In the Herald, a columnist argues that One Nation's support has not yet peaked, writing that 2027 will be another uncertain year and that the party will continue to draw on that uncertainty. No author was given in the supplied text.",
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/politics/federal/some-say-one-nation-s-support-base-has-peaked-i-m-not-one-of-them-20261217-p61n2x.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Ben Raue reports the Victorian Legislative Council count has finished, with the Greens winning all three of the last seats in doubt.",
+        "outlet": "The Tally Room",
+        "url": "https://www.tallyroom.com.au/69403"
+      },
+      {
+        "text": "Also at The Tally Room, Ben Raue argues Victoria's preference distributions showed two hardening blocs, with Labor receiving few preferences in early counting rounds — a dynamic worth watching in NSW.",
+        "outlet": "The Tally Room",
+        "url": "https://www.tallyroom.com.au/69399"
+      },
+      {
+        "text": "Treasurer Jim Chalmers has rejected advice to scrap a state GST arrangement that the Productivity Commission warns will cost $26.7 billion by 2030, the South Coast Register reports.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9411332/chalmers-rejects-advice-to-end-failed-state-gst-deal/"
+      },
+      {
+        "text": "Crikey names its politician of the year, saying the winner managed what few incumbents did in 2026 — a comfortable re-election.",
+        "outlet": "Crikey",
+        "url": "https://www.crikey.com.au/2026/12/17/crikey-awards-politician-of-the-year-2026/"
+      }
+    ]
+  }
+}
