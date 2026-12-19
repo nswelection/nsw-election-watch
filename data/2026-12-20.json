@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "nStories": 4,
+  "topLine": "A quiet pre-Christmas day for NSW state politics, with no significant developments reported in Kiama or the South Coast. The main items are the Greens naming a candidate for Port Stephens for the 13 March 2027 state election and reporting that the independent movement behind Ross Kerridge's Newcastle win is weighing a 2027 challenge. The Daily Telegraph also reports a developer's warning to the Minns government over proposed mandatory accessibility rules in the building code.",
+  "briefing": {
+    "topLine": "A quiet pre-Christmas day for NSW state politics, with no significant developments reported in Kiama or the South Coast. The main items are the Greens naming a candidate for Port Stephens for the 13 March 2027 state election and reporting that the independent movement behind Ross Kerridge's Newcastle win is weighing a 2027 challenge. The Daily Telegraph also reports a developer's warning to the Minns government over proposed mandatory accessibility rules in the building code.",
+    "localWatch": "",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "Ross Kerridge reveals his election plans as independent movement eyes 2027",
+            "summary": "The Newcastle Herald reports that Ross Kerridge's win in Newcastle has prompted discussion of a broader independent push, and examines whether that movement will target the 2027 NSW state election.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "Newcastle Herald",
+                "url": "https://www.newcastleherald.com.au/story/9348189/our-newcastle-group-eyes-2027-nsw-state-election-challenge/"
+              }
+            ]
+          },
+          {
+            "headline": "University sociology lecturer to carry Greens banner in Port Stephens",
+            "summary": "The Port Stephens Greens have told supporters by email that Karen van Lonkhuyzen will be their candidate for the seat, the Newcastle Herald reports. She will contest Port Stephens at the NSW election on 13 March 2027.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "Newcastle Herald",
+                "url": "https://www.newcastleherald.com.au/story/9407843/greens-name-karen-van-lonkhuyzen-to-contest-port-stephens/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "‘We won’t build’: Meriton boss wedges Premier over new code",
+            "summary": "The Daily Telegraph reports that Meriton founder Harry Triguboff has warned the Minns government against mandatory accessibility rules in the building code. Only the headline was available, so no further detail is reported here.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/we-wont-build-harry-triguboff-warns-minns-government-against-mandatory-accessibility-rules/news-story/748b6c1a5e9124f1cfe56d53d832238d"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "Find out how much Wollongong council will spend on skate parks in CBD and Thirroul",
+            "summary": "The Illawarra Mercury reports that Wollongong City Council will consider recommended tenders totalling about $4.3 million for skate parks at MacCabe Park and WF Jackson Park at Thirroul.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9404957/new-skate-parks-to-cost-wollongong-council-millions-of-dollars/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": []
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Federally, the AFR assesses whether Anthony Albanese can reverse Labor's slump, reporting that two million Labor voters have shifted to One Nation over the past year and that the Prime Minister is relying on a budget reset and rate cuts.",
+        "outlet": "AFR",
+        "url": "https://www.afr.com/politics/federal/a-year-of-living-dangerously-can-albanese-turn-around-labor-s-slump-20261219-p61n45"
+      }
+    ]
+  }
+}
