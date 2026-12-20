@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-21",
+  "nStories": 6,
+  "topLine": "A quiet pre-Christmas day in NSW politics dominated by infrastructure and service delivery. The Australian Financial Review reports industry warnings that a drying-up NSW project pipeline could cost jobs, homes and growth, while Guardian Australia reports that Indigenous people made up 40 per cent of a sharp rise in the state's prison population last summer. The Sydney Morning Herald reports more Sydney ferry wharves closing for months after defects were found.",
+  "briefing": {
+    "topLine": "A quiet pre-Christmas day in NSW politics dominated by infrastructure and service delivery. The Australian Financial Review reports industry warnings that a drying-up NSW project pipeline could cost jobs, homes and growth, while Guardian Australia reports that Indigenous people made up 40 per cent of a sharp rise in the state's prison population last summer. The Sydney Morning Herald reports more Sydney ferry wharves closing for months after defects were found.",
+    "localWatch": "",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": []
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "First Nations people made up 40% of NSW’s ‘unprecedented’ prison population surge last summer",
+            "summary": "Guardian Australia reports that an internal departmental briefing it has seen shows Indigenous people accounted for 40 per cent of a policing-driven rise in the NSW prison population between December 2025 and March 2026, which the state's crime statistics agency described as among the fastest increases on record. According to the report, the briefing also projected the prison population would exceed the number of available beds.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/21/indigenous-australians-prisons-nsw-overcrowding-ntwnfb"
+              }
+            ]
+          },
+          {
+            "headline": "Defects force growing list of Sydney ferry wharves to close for months",
+            "summary": "The Sydney Morning Herald reports that cracks found in gangways will force two more wharves to shut to ferry commuters early in the new year for urgent repairs, adding to a growing list of closures.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "The Sydney Morning Herald",
+                "url": "https://www.smh.com.au/national/nsw/defects-force-growing-list-of-sydney-ferry-wharves-to-close-for-months-20261220-p61m9d.html"
+              }
+            ]
+          },
+          {
+            "headline": "Aged care homes warn of more hospital trips as rural GP service closes",
+            "summary": "The ABC reports that aged care providers in the NSW Southern Highlands say the loss of on-call GPs from January could result in more ambulance trips to hospital for frail residents.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-20/southern-highlands-after-hours-gp-closure-aged-care/107510934"
+              }
+            ]
+          },
+          {
+            "headline": "NSW rolls out vape recycling plan as battery fires plague rubbish trucks",
+            "summary": "The NSW government has announced that residents can dispose of old vapes free of charge at more than 100 recycling centres across the state, the ABC reports, amid battery fires affecting rubbish trucks.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Industry warns of economic hit as NSW project pipeline dries up",
+            "commentator": "The Australian Financial Review",
+            "summary": "The AFR reports industry concerns that billions of dollars in transport and health cuts, while potentially helping curb inflation, leave NSW facing an infrastructure \"cliff\" that the paper says could cost jobs, homes and growth.",
+            "links": [
+              {
+                "outlet": "The Australian Financial Review",
+                "url": "https://www.afr.com/companies/infrastructure/industry-warns-of-economic-hit-as-nsw-project-pipeline-dries-up-20261221-p61ng2"
+              }
+            ]
+          },
+          {
+            "headline": "How the NSW government can avoid a Victorian-style election upheaval",
+            "commentator": "The New Daily",
+            "summary": "The New Daily argues that while conservatives in Victoria united to remove Labor from office, a range of factors could produce a very different outcome at the NSW election.",
+            "links": [
+              {
+                "outlet": "The New Daily",
+                "url": "https://www.thenewdaily.com.au/news/politics/australian-politics/2026/12/20/nsw-election-upheaval"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Victoria: a large protest against the repeal of the state's treaty is expected as the 61st Victorian Parliament opens.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening/"
+      }
+    ]
+  }
+}
