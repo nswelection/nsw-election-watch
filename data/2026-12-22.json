@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-22",
+  "nStories": 10,
+  "topLine": "The retirement of former NSW Nationals leader Dugald Saunders dominated state politics, with outlets reporting he is the ninth Coalition MP to stand down before the March election and that analysts expect One Nation to be competitive in his seat of Dubbo. The Daily Telegraph separately reports a former Liberal minister is preparing a comeback bid, and school funding re-emerged as a point of contention between principals, the Education Department and commentators. Nothing of major state-political consequence was reported for Kiama or the South Coast.",
+  "briefing": {
+    "topLine": "The retirement of former NSW Nationals leader Dugald Saunders dominated state politics, with outlets reporting he is the ninth Coalition MP to stand down before the March election and that analysts expect One Nation to be competitive in his seat of Dubbo. The Daily Telegraph separately reports a former Liberal minister is preparing a comeback bid, and school funding re-emerged as a point of contention between principals, the Education Department and commentators. Nothing of major state-political consequence was reported for Kiama or the South Coast.",
+    "localWatch": "The only direct local item is a Kiama Municipal Council decision securing the Kiama and District Historical Society's tenure at Pilots Cottage for five years. No state funding, health, transport or candidate news specific to Kiama or the Shoalhaven was reported in the supplied coverage.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Five-year licence secures Historical Society’s home at Pilots Cottage",
+            "summary": "Kiama Municipal Council has signed a new licence agreement allowing the Kiama and District Historical Society to remain at Pilots Cottage for at least another five years, according to the council.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "Kiama Council",
+                "url": "https://www.kiama.nsw.gov.au/Council/News/Five-year-licence-secures-Historical-Society%E2%80%99s-home-at-Pilots-Cottage"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "Former Nationals leader quits, leaving Dubbo vulnerable to One Nation",
+            "summary": "The Sydney Morning Herald reports that former NSW Nationals leader Dugald Saunders will retire at the March election, describing politics as “increasingly unforgiving”. AAP reports he is the ninth Coalition MP to stand down ahead of the election, with experts predicting One Nation could take the seat, while news.com.au reports Saunders warned the party could mount a “tough fight” in his area.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/national/nsw/former-nationals-leader-quits-leaving-dubbo-vulnerable-to-one-nation-20261221-p61nvx.html"
+              },
+              {
+                "outlet": "AAP News",
+                "url": "https://aapnews.aap.com.au/news/relentless-former-state-nationals-leader-steps-down"
+              },
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/former-nsw-nationals-leader-dugald-saunders-quits-politics-leaving-safe-seat-vulnerable-to-one-nation/news-story/37813a01861b953d054a6f29cfade152"
+              },
+              {
+                "outlet": "news.com.au",
+                "url": "https://www.news.com.au/national/nsw-act/politics/retiring-nationals-mp-dugald-saunders-leaves-dubbo-open-to-a-one-nation-win/news-story/09d03787934ad38e28f511e8317803b6"
+              },
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/breaking-news/retiring-nationals-mp-dugald-saunders-leaves-dubbo-open-to-a-one-nation-win/news-story/09d03787934ad38e28f511e8317803b6"
+              },
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9412699/ninth-coalition-mp-stands-down-as-one-nation-closes-in/"
+              }
+            ]
+          },
+          {
+            "headline": "Ex-Liberal minister plots political comeback",
+            "summary": "The Daily Telegraph reports that former Liberal minister Stuart Ayres is planning a return to politics by contesting his former seat of Penrith. No further detail was available in the supplied text.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/former-liberal-minister-stuart-ayres-plots-political-comeback-to-contest-old-penrith-seat/news-story/3f555c168fe025ce5d007f5a45efc875"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "‘Lump of coal’: NSW teachers axed weeks before Christmas",
+            "summary": "The Daily Telegraph reports that principals have warned of overcrowded classrooms as the NSW Department of Education overhauls school funding. Only the headline and description were available.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/principals-warn-of-overcrowded-classrooms-as-department-of-education-overhauls-nsw-school-funding/news-story/0c80b2edbd2d5f3b5508d58d7e827c01"
+              }
+            ]
+          },
+          {
+            "headline": "New intake of paramedics and control staff for NSW Ambulance",
+            "summary": "The NSW Government says 48 new paramedic graduates and 17 emergency medical call takers were inducted into NSW Ambulance at a ceremony at the State Operations Centre in Sydney on Friday.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/new-intake-of-paramedics-and-control-staff-for-nsw-ambulance-3"
+              }
+            ]
+          },
+          {
+            "headline": "Lack of dogs sees support for new greyhound track withdrawn",
+            "summary": "The ABC reports Greyhound Racing NSW will not proceed with a proposed track at Orange, citing a decline in breeding numbers, despite plans being approved earlier this year.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-21/greyhound-racing-governing-body-drops-support-for-new-track/107522832"
+              }
+            ]
+          },
+          {
+            "headline": "New Service NSW Centre for Penrith",
+            "summary": "The Minns Government announced the opening of a new Service NSW Centre in Penrith, which it says will give residents easier access to government services.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/new-service-nsw-centre-for-penrith"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "Council corruption inquiry to probe roadworks leader",
+            "summary": "The South Coast Register, carrying AAP copy, reports that a council corruption inquiry will examine two city council workers over allegedly fraudulent invoices submitted for roadworks. The allegations are untested and no findings have been reported.",
+            "tags": [
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9412746/council-corruption-inquiry-to-probe-roadworks-leader/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Report card: Grades are in for Minns, group of underachievers",
+            "summary": "The Daily Telegraph publishes its 2026 political report card assessing the performance of the Minns Government. Only the headline was available in the supplied text.",
+            "commentator": "The Daily Telegraph",
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/nsw-political-report-card-2026-grades-in-for-minns-government/news-story/1419f005fc603abc63be4f866b2618ee"
+              }
+            ]
+          },
+          {
+            "headline": "Full funding could stop school exodus",
+            "summary": "The Sydney Morning Herald argues that public schools will struggle to hold onto students while private campuses receive the larger share of taxpayer support, making the case for full public school funding.",
+            "commentator": "The Sydney Morning Herald",
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/national/nsw/full-funding-could-stop-school-exodus-20261221-p61nwp.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Victoria: a new parliament opened with plans to scrap a treaty dominating proceedings, as thousands rallied outside against the incoming government's position.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9412566/mps-take-their-places-as-protest-overshadows-parliament/"
+      },
+      {
+        "text": "Federal: The Australian reports Anthony Albanese has resisted calls for a major cyber security overhaul, with national cabinet to focus instead on intelligence sharing.",
+        "outlet": "The Australian",
+        "url": "https://www.theaustralian.com.au/nation/politics/national-cabinet-to-focus-on-intelligence-sharing-as-albanese-rejects-major-cyber-overhaul/news-story/6340d11843ebd9ea70fb65ef0bb9f4ec"
+      }
+    ]
+  }
+}
