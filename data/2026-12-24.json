@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-24",
+  "nStories": 13,
+  "topLine": "With a NSW election due in March, the campaign framing sharpened: The Australian reports NSW Labor is putting distance between itself and the federal government, while One Nation used the AFR to pitch buying back privatised public assets. On the government side, the AFR reports frontline agency pay budgets have blown out by about $2 billion since the wages cap was scrapped, and the government rejected a parliamentary inquiry's call for a moratorium on waste-to-energy projects. A report from a year-long inquiry found youth crime in NSW is declining and that tightened regional bail laws did not reduce offending.",
+  "briefing": {
+    "topLine": "With a NSW election due in March, the campaign framing sharpened: The Australian reports NSW Labor is putting distance between itself and the federal government, while One Nation used the AFR to pitch buying back privatised public assets. On the government side, the AFR reports frontline agency pay budgets have blown out by about $2 billion since the wages cap was scrapped, and the government rejected a parliamentary inquiry's call for a moratorium on waste-to-energy projects. A report from a year-long inquiry found youth crime in NSW is declining and that tightened regional bail laws did not reduce offending.",
+    "localWatch": "",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "NSW Labor distances itself from Albanese before March poll",
+            "summary": "The Australian reports NSW Labor is seeking distance from Prime Minister Anthony Albanese ahead of the March state election, with the report framed around Treasurer Daniel Mookhey urging voters to set aside federal difficulties. The article is behind the outlet's paywall, so further detail was not available.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/daniel-mookhey-urges-voters-to-ignore-federal-woes-before-march-election/news-story/d3d8c776cb9d1418b8d65867726093e2"
+              }
+            ]
+          },
+          {
+            "headline": "One Nation pitches buyback of privatised NSW public assets",
+            "summary": "The AFR reports One Nation's NSW leader Mike Newman says he will campaign on buying back previously privatised infrastructure at low prices. The pitch is aimed at the state poll scheduled for early next year.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "AFR",
+                "url": "https://www.afr.com/politics/nsw-one-nation-pitches-buyback-of-privatised-public-assets-20261223-p61jkb"
+              }
+            ]
+          },
+          {
+            "headline": "Taxpayers could be on hook for millions in party debt",
+            "summary": "The report says there are concerns that large sums now available to political parties under new electoral regulations could be misused. No findings or allegations against any named party are reported.",
+            "tags": [
+              "FUNDING",
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9413767/taxpayers-could-be-on-hook-for-millions-in-party-debt/"
+              }
+            ]
+          },
+          {
+            "headline": "‘Fierce advocate’: Councillor to contest Hornsby at state election",
+            "summary": "The Daily Telegraph reports Labor has selected long-serving councillor Janelle McIntosh as its candidate for the state seat of Hornsby. The full report is paywalled.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/hornsby-advocate/labor-selects-longserving-councillor-janelle-mcintosh-to-contest-nsw-seat-of-hornsby/news-story/61b9ad95ce066f1127b08224d14f4db4"
+              }
+            ]
+          },
+          {
+            "headline": "‘Way too many lies’: Farmer runs for NSW’s biggest seat",
+            "summary": "The Daily Telegraph reports farmer Sally Edwards is running as an independent in Barwon, the state's largest seat, and is critical of energy transmission body EnergyCo. The article is paywalled, so the detail of her campaign was not available.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/dubbo/fundamentally-flawed-sally-edwards-takes-aim-at-energyco-in-independent-barwon-election-bid/news-story/5c051215b804dac93dee540e626dd512"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "NSW frontline staff budgets blow out by $2b as pay surges",
+            "summary": "The AFR reports that scrapping the public sector wages cap has lifted NSW public sector pay ahead of other states, with frontline agency budgets blowing out by around $2 billion before the March election.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "AFR",
+                "url": "https://www.afr.com/politics/nsw-frontline-staff-budgets-blow-out-by-2b-as-pay-surges-20261223-p61ns0"
+              }
+            ]
+          },
+          {
+            "headline": "Decline in youth crime in NSW prompts rebuke of media coverage, politicians",
+            "summary": "The ABC reports a year-long inquiry has concluded youth crime in NSW is declining and that the tightening of bail laws following a spate of offending in regional NSW had no impact on reducing crime. The report is also reported as criticising media coverage and political commentary on the issue.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-23/nsw-youth-crime-in-decline-new-report-finds/107529386"
+              }
+            ]
+          },
+          {
+            "headline": "Backlash sparked as NSW rejects calls for moratorium on waste incinerators",
+            "summary": "The ABC reports the NSW government has rejected a parliamentary inquiry recommendation for a moratorium on waste-to-energy technology, as it considers options for handling household red-bin waste. The ABC reports the decision has drawn criticism.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608"
+              }
+            ]
+          },
+          {
+            "headline": "‘What’s the point?’: Working parents face more childcare hikes",
+            "summary": "The Daily Telegraph reports childcare providers are warning of staff cuts and fee increases, which the paper attributes to a reduction in NSW government funding for centres. The article is paywalled and the government's response was not available in the supplied text.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/parramatta/childcare-providers-warn-of-staff-cuts-and-fee-hikes-as-minns-government-slashes-150m-from-centres/news-story/fe39f8e55a4719ba490320ed75338c08"
+              }
+            ]
+          },
+          {
+            "headline": "All politicians to be given home security, duress alarm",
+            "summary": "An upgrade to security arrangements for politicians, including home security and duress alarms, is to be rolled out next year following an alleged attack on an MP, the report says.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9413443/all-politicians-to-be-given-home-security-duress-alarm/"
+              }
+            ]
+          },
+          {
+            "headline": "Smith Street developer defends 79 per cent cut in affordable apartments",
+            "summary": "The Illawarra Mercury reports Urban Property Group has defended a proposal to reduce the affordable housing component at the Keira Place development in Wollongong's CBD from 84 apartments to 17.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9413021/developer-defends-proposed-wollongong-affordable-housing-cut/"
+              }
+            ]
+          },
+          {
+            "headline": "Minns Labor Government school mobile phone ban continues to deliver improved student outcomes",
+            "summary": "In a ministerial release, the NSW government says new survey data shows continued improvement in student learning, concentration and social interaction in public schools more than three years after mobile phones were banned. The claims are the government's own.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-school-mobile-phone-ban-continues-to-deliver-improved-student-outcomes"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "One Nation has its sights on NSW. Who’s on the ballot, and what is the party selling?",
+            "commentator": "Crikey",
+            "summary": "Crikey examines One Nation's candidates, policies and polling ahead of next year's NSW election, arguing the party is targeting Nationals heartland seats while also posing a risk for Labor. The assessment is the publication's own.",
+            "tags": [
+              "OPINION",
+              "POLLING",
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "Crikey",
+                "url": "https://www.crikey.com.au/2026/12/23/nsw-election-2027-one-nation-candidates-policy-polling/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Ben Raue models how the past two Victorian state elections might have fallen under a proportional voting system — a useful reference point for debates about electoral systems.",
+        "outlet": "The Tally Room",
+        "url": "https://www.tallyroom.com.au/69418"
+      },
+      {
+        "text": "Crikey surveys federal Labor's challenges heading into 2027, including economic pressure, cyberattacks and Taiwan tensions — context for how the federal climate plays into the NSW campaign.",
+        "outlet": "Crikey",
+        "url": "https://www.crikey.com.au/2026/12/23/labor-party-anthony-albanese-2026-2027-ai-cybersecurity-taiwan-polling/"
+      }
+    ]
+  }
+}
