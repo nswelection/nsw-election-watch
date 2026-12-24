@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-25",
+  "nStories": 8,
+  "topLine": "A quiet Christmas Day in NSW politics, with the main development a dispute over the corruption watchdog: the Australian Financial Review reports the Minns government claims One Nation's pledge to abolish independent agencies would capture ICAC. The Sydney Morning Herald also publishes a study in which former Coalition ministers nominated government departments as the biggest brake on their policy agendas. Locally, the Illawarra Mercury reports Kiama residents rallying against proposed CBD building heights.",
+  "briefing": {
+    "topLine": "A quiet Christmas Day in NSW politics, with the main development a dispute over the corruption watchdog: the Australian Financial Review reports the Minns government claims One Nation's pledge to abolish independent agencies would capture ICAC. The Sydney Morning Herald also publishes a study in which former Coalition ministers nominated government departments as the biggest brake on their policy agendas. Locally, the Illawarra Mercury reports Kiama residents rallying against proposed CBD building heights.",
+    "localWatch": "Building heights in the Kiama CBD remain the live local issue, with the Illawarra Mercury reporting a rally near a proposed 11-storey apartment development. Elsewhere on the coast, the Daily Telegraph reports the NSW government is to look at the future of an abandoned Batemans Bay waterfront motel, and the South Coast Register sets out summer healthcare options including Shoalhaven Hospital's expanded emergency department.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "'Devastated': Kiama residents take to the streets to fight high-rises in their town",
+            "summary": "The Illawarra Mercury reports that a rally over building heights in the Kiama CBD was held at noon on Monday, near the site of a proposed 11-storey apartment development known as Level 33.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9407196/kiama-cbd-rally-to-protest-rising-apartment-building-heights/"
+              }
+            ]
+          },
+          {
+            "headline": "Fresh hope for motel left to rot on prime waterfront land",
+            "summary": "The Daily Telegraph reports that the NSW government is to investigate the future of an abandoned waterfront motel at Batemans Bay. Only the outlet's headline and web address were available for this item.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/thesouthcoastnews/nsw-government-to-investigate-future-of-abandoned-batemans-bay-bay-waters-motel/news-story/351ba592392886dd59359bfb151dca3d"
+              }
+            ]
+          },
+          {
+            "headline": "Need medical care this summer? What to know about the expanded Shoalhaven Hospital",
+            "summary": "The South Coast Register has published a guide to healthcare options in the Shoalhaven over summer, covering GPs, pharmacies, urgent care and the expanded emergency department at Shoalhaven Hospital.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9411070/where-to-get-medical-care-in-the-shoalhaven-this-summer/"
+              }
+            ]
+          },
+          {
+            "headline": "Lake levels to be monitored over holiday break",
+            "summary": "Shoalhaven City Council says its staff will keep monitoring water levels at Lake Conjola and Lake Tabourie through the Christmas and New Year period.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Shoalhaven City Council",
+                "url": "https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Lake-levels-to-be-monitored-over-holiday-break"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": []
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Bureaucratic block: Public servants revealed as the worst stallers of NSW reforms",
+            "summary": "The Sydney Morning Herald reports on a new study in which former NSW ministers who served in the previous Coalition government identified departments as the single biggest constraint on delivering their policy plans.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Sydney Morning Herald",
+                "url": "https://www.smh.com.au/politics/nsw/bureaucratic-block-public-servants-revealed-as-the-worst-stallers-of-nsw-reforms-20261225-p61mht.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+              }
+            ]
+          },
+          {
+            "headline": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
+            "summary": "The ABC reports that 20 residents are moving into an $8.5 million social housing complex in Sydney, built for seniors and managed by Homes NSW.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"
+              }
+            ]
+          },
+          {
+            "headline": "New Warrawong seawall restores community access to Lake Illawarra foreshore",
+            "summary": "The NSW government says the Lake Illawarra foreshore at Kully Bay, Warrawong, has reopened to the public following a rebuild of the seawall.",
+            "tags": [
+              "FUNDING"
+            ],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/new-warrawong-seawall-restores-community-access-to-lake-illawarra-foreshore"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "NSW Labor allege One Nation plan to control ICAC",
+            "summary": "The Australian Financial Review reports that the Minns government argues a One Nation pledge to abolish independent agencies would extend to the state's corruption watchdog, the ICAC. The claim is an allegation by the government about One Nation's policy, as reported by the AFR.",
+            "tags": [
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "AFR",
+                "url": "https://www.afr.com/politics/federal/nsw-labor-allege-one-nation-plan-to-control-icac-20261224-p61omh"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": []
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Wire coverage carried by South Coast mastheads reports a state coalition government finished the parliamentary year with three legislative wins and three losses, among them youth offending laws; the report does not name the state in the supplied text.",
+        "outlet": "Milton Ulladulla Times",
+        "url": "https://www.ulladullatimes.com.au/story/9413795/youth-offending-laws-pass-in-year-end-policy-blitz/"
+      },
+      {
+        "text": "A related wire report says a state government enters the new year with a mix of wins and losses and a \"fine balance\" to manage in the next parliamentary year.",
+        "outlet": "Illawarra Mercury",
+        "url": "https://www.illawarramercury.com.au/story/9414043/coalition-faces-fine-balance-in-new-parliament-year/"
+      },
+      {
+        "text": "Ben Raue at The Tally Room closes the year by modelling what results an elected UK Senate might produce, following his earlier post on replacing the House of Lords.",
+        "outlet": "The Tally Room",
+        "url": "https://www.tallyroom.com.au/69421"
+      }
+    ]
+  }
+}
