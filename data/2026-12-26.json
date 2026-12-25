@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-26",
+  "nStories": 4,
+  "topLine": "A quiet Boxing Day for NSW politics, with coverage dominated by Christmas storms rather than government or campaign news. The most substantial political item is a Sydney Morning Herald report that more than 600 aged care beds were lost across NSW in a single year as operators withdraw and construction costs stall new supply, which it links to deepening hospital bed block. The Minns government also used the holiday period to publish public sector workforce survey results, while The Australian reports an anti-tax campaign aimed at Labor-held marginal seats in NSW.",
+  "briefing": {
+    "topLine": "A quiet Boxing Day for NSW politics, with coverage dominated by Christmas storms rather than government or campaign news. The most substantial political item is a Sydney Morning Herald report that more than 600 aged care beds were lost across NSW in a single year as operators withdraw and construction costs stall new supply, which it links to deepening hospital bed block. The Minns government also used the holiday period to publish public sector workforce survey results, while The Australian reports an anti-tax campaign aimed at Labor-held marginal seats in NSW.",
+    "localWatch": "",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "Anti-tax lobby targets Labor’s marginal seats",
+            "summary": "The Australian reports that an anti-tax campaign is targeting Labor-held marginal seats in NSW in an effort to increase pressure on Prime Minister Anthony Albanese. The article is behind a paywall and no further detail was available in the supplied text.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/antitax-campaign-targets-nsw-marginal-seats-to-ramp-up-pressure-on-anthony-albanese/news-story/bdf8d23ddaa572b79d43ad8346824a9e"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Revealed: The NSW suburbs losing aged care beds as bed block crisis deepens",
+            "summary": "The Sydney Morning Herald reports that NSW has lost more than 600 aged care beds in the space of a year, with major operators pulling out of the sector and rising construction costs holding back new supply. The masthead links the losses to a worsening hospital bed block problem.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Sydney Morning Herald",
+                "url": "https://www.smh.com.au/national/nsw/revealed-the-nsw-suburbs-losing-aged-care-beds-as-bed-block-crisis-deepens-20261226-p61o1t.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+              }
+            ]
+          },
+          {
+            "headline": "Fewer NSW public sector staff planning to leave, engagement up, as Minns Labor Government rebuilds essential services",
+            "summary": "In a ministerial release, the NSW government says public sector employees report higher job satisfaction and fewer intentions to leave, which it presents as evidence of its work strengthening essential services. The statement adds that, while the results are encouraging, there is more to do.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "NSW Government",
+                "url": "https://www.nsw.gov.au/ministerial-releases/fewer-nsw-public-sector-staff-planning-to-leave-engagement-up-as-minns-labor-government-rebuilds-essential-services"
+              }
+            ]
+          },
+          {
+            "headline": "Confusion reigns in fight to save struggling CBD fig tree",
+            "summary": "The Illawarra Mercury reports that the NSW Planning Department is investigating the health of a heritage-listed fig tree on a construction site in the Wollongong CBD.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9413863/wollongongs-heritage-listed-fig-tree-under-investigation/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": []
+      }
+    ],
+    "elsewhere": []
+  }
+}
