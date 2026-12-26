@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-27",
+  "nStories": 3,
+  "topLine": "A quiet post-Christmas news day in NSW politics, dominated by holiday-period weather coverage rather than political developments. The most substantive items are criticism of the Minns government's proposed changes to affordable housing management, reported by the Sydney Morning Herald, and a Daily Telegraph report on record electric vehicle numbers prompting an expanded charger rollout. The Daily Telegraph also reports a rare public appearance by former premier Gladys Berejiklian in support of the Liberals.",
+  "briefing": {
+    "topLine": "A quiet post-Christmas news day in NSW politics, dominated by holiday-period weather coverage rather than political developments. The most substantive items are criticism of the Minns government's proposed changes to affordable housing management, reported by the Sydney Morning Herald, and a Daily Telegraph report on record electric vehicle numbers prompting an expanded charger rollout. The Daily Telegraph also reports a rare public appearance by former premier Gladys Berejiklian in support of the Liberals.",
+    "localWatch": "",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "Star power: Libs receive Glad tidings for battle ahead",
+            "summary": "The Daily Telegraph's \"The Sauce\" column reports that former premier Gladys Berejiklian made a rare public appearance urging support for the Liberals, in an appearance for Maria Kovacic. No further detail was supplied.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/the-sauce-gladys-berejiklian-urges-support-for-liberals-in-rare-public-appearance-for-maria-kovacic/news-story/07032c49194baf809aa96f8e9dc652fd"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "‘Getting their cake and eating it too’: Backlash over NSW affordable housing changes",
+            "summary": "The Sydney Morning Herald reports that the Minns government's new plan for how affordable housing is managed has drawn criticism from what it describes as an unlikely alliance of critics. According to the report, those critics argue the changes would \"deepen suspicions\" that private profit is being placed ahead of public benefit.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Sydney Morning Herald",
+                "url": "https://www.smh.com.au/politics/nsw/getting-their-cake-and-eating-it-too-backlash-over-nsw-affordable-housing-changes-20261227-p61o6g.html"
+              }
+            ]
+          },
+          {
+            "headline": "EV boom explodes past 178,000 as charger blitz unveiled",
+            "summary": "The Daily Telegraph reports that electric vehicle numbers in NSW have passed 178,000, and that the surge is prompting the Minns government to roll out additional public chargers.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/fueldodging-nsw-motorists-drive-record-surge-in-evs-forcing-chris-minns-to-roll-out-more-chargers/news-story/1a724cab6173fab661b0c70000e467bf"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": []
+      }
+    ],
+    "elsewhere": []
+  }
+}
