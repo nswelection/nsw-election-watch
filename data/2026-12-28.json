@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-28",
+  "nStories": 5,
+  "topLine": "The NSW Electoral Commission has launched legal action against former Liberal candidate Scott Yung over allegedly unlawful donations linked to the 2019 state election, the state's biggest integrity development of the day. Elsewhere, the Herald reports NSW unions are mobilising against rising One Nation support among their members ahead of what it describes as a tight 2027 contest, while planning decisions that bypass councils are reported to be generating electoral risk for Labor. There was no significant Kiama or South Coast political news in the past 24 hours.",
+  "briefing": {
+    "topLine": "The NSW Electoral Commission has launched legal action against former Liberal candidate Scott Yung over allegedly unlawful donations linked to the 2019 state election, the state's biggest integrity development of the day. Elsewhere, the Herald reports NSW unions are mobilising against rising One Nation support among their members ahead of what it describes as a tight 2027 contest, while planning decisions that bypass councils are reported to be generating electoral risk for Labor. There was no significant Kiama or South Coast political news in the past 24 hours.",
+    "localWatch": "",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "‘Diabolical situation’: Unions fight back against surging One Nation in tight NSW election race",
+            "summary": "The Sydney Morning Herald reports that NSW unions have begun a campaign against Pauline Hanson's One Nation after internal research indicated growing support for the party among union members. The report frames the next NSW election as a tight race.",
+            "tags": [
+              "POLLING"
+            ],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/politics/nsw/diabolical-situation-unions-fight-back-against-surging-one-nation-in-tight-nsw-election-race-20261228-p61n91.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "‘Vandalism’: How Mosman will be transformed by $1b apartment frenzy",
+            "summary": "The Sydney Morning Herald reports on apartment development in Mosman and local anger at the NSW government's decision to bypass the council on major developments. The paper reports that the backlash is expected to cost Labor votes at the election.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/politics/nsw/vandalism-how-mosman-will-be-transformed-by-1b-apartment-frenzy-20261228-p61j5w.html"
+              }
+            ]
+          },
+          {
+            "headline": "Business lobby demands NSW overrule council gas bans",
+            "summary": "The Daily Telegraph reports that business groups are urging the Minns government to override gas bans adopted by councils across Greater Sydney. Only the headline was available, so no further detail is reported here.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/minns-government-urged-to-overrule-council-gas-bans-across-greater-sydney/news-story/4b3e6c86fbb4f4bbe7256d7c8dca6543"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "Former NSW Liberal candidate Scott Yung charged over unlawful election donations",
+            "summary": "The NSW Electoral Commission has launched legal action against former Liberal candidate Scott Yung in relation to allegedly unlawful donations, according to reports in the Sydney Morning Herald, The Australian and The Daily Telegraph. The Herald notes Yung contested the 2019 state election for the Liberals against Chris Minns. The allegations are untested and are yet to be dealt with by a court.",
+            "tags": [
+              "INTEGRITY",
+              "FUNDING",
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/national/nsw/former-nsw-liberal-candidate-scott-yung-charged-over-unlawful-election-donations-20261227-p61ox7.html"
+              },
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/politics/former-liberal-candidate-scott-yung-charged-with-accepting-unlawful-donations/news-story/2cb47f3de63a91728811315fb93a14dd"
+              },
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/former-liberal-candidate-scott-yung-charged-over-unlawful-nsw-election-donations/news-story/1669f4860b367e027c69ba75a333c4cd"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "The airport metro risks becoming a white elephant",
+            "summary": "The Sydney Morning Herald argues the NSW government needs to sustain an infrastructure pipeline to support Sydney's growth, raising concerns about the airport metro's prospects. No individual author was supplied, so the view is attributed to the masthead.",
+            "commentator": "Sydney Morning Herald",
+            "links": [
+              {
+                "outlet": "Sydney Morning Herald",
+                "url": "https://www.smh.com.au/national/nsw/the-airport-metro-risks-becoming-a-white-elephant-20261228-p61owj.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Mark Kenny asks whether 2026 election results from Hungary to Brazil suggest voters are tiring of divisive populism.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9414133/kenny-after-a-decade-of-division-are-voters-tired-of-populism/"
+      },
+      {
+        "text": "Tasmania: the contract for Hobart's AFL stadium has been released with hundreds of pages redacted, drawing criticism over secrecy.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9414305/heavily-redacted-stadium-deal-fuels-secrecy-criticism/"
+      },
+      {
+        "text": "Federally, The Australian argues Anthony Albanese faces his toughest test in 2027 after a Newspoll slump.",
+        "outlet": "The Australian",
+        "url": "https://www.theaustralian.com.au/commentary/newspoll-demographics-reveal-the-extent-of-anthony-albaneses-challenge-to-win-the-next-election/news-story/c34db4107d8e3ba92c1a3a6d3a8ca1fd"
+      }
+    ]
+  }
+}
