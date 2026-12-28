@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-29",
+  "nStories": 4,
+  "topLine": "A quiet holiday-period day for NSW politics, with no campaign events, polling or parliamentary activity reported. The most substantial item is the Sydney Morning Herald's report on endoscopy waiting lists at Westmead Hospital, where it says more than half of 2400 patients have waited longer than clinically recommended. The Australian also reports that concerns were raised about NSW Police digital systems months before cyber attacks, and that at least one NSW independent candidate is campaigning outside the teal brand.",
+  "briefing": {
+    "topLine": "A quiet holiday-period day for NSW politics, with no campaign events, polling or parliamentary activity reported. The most substantial item is the Sydney Morning Herald's report on endoscopy waiting lists at Westmead Hospital, where it says more than half of 2400 patients have waited longer than clinically recommended. The Australian also reports that concerns were raised about NSW Police digital systems months before cyber attacks, and that at least one NSW independent candidate is campaigning outside the teal brand.",
+    "localWatch": "",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "Teal-tied no more: independents go it alone",
+            "summary": "The Australian reports that some independent candidates contesting NSW seats are campaigning separately from the teal brand. Only the headline was available; further detail is behind the outlet's paywall.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/independent-nsw-candidate-kal-glanznig-strikes-out-alone-from-teal-brand-for-bootstrap-campaign/news-story/fc2a92650cd07fbfabf49ed3203d07b1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Sydney cancer crisis, patients forced to wait months",
+            "summary": "The Sydney Morning Herald reports that more than half of the 2400 patients on the endoscopy waiting list at Westmead Hospital have waited longer than clinically recommended. The list includes colonoscopies ordered to check for suspected bowel cancer.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/national/nsw/sydney-cancer-crisis-patients-forced-to-wait-months-20261229-p61ovt.html"
+              }
+            ]
+          },
+          {
+            "headline": "Alarm raised over NSW Police cyber safety months before attacks",
+            "summary": "The Australian reports that concerns were raised about NSW Police digital systems months before cyber attacks occurred. Only the headline was available; the article text is behind the outlet's paywall.",
+            "tags": [
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/alarm-raised-over-nsw-polices-digital-systems-months-before-cyber-attacks/news-story/032778bc37c273cd1610a25da49e650e"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Workers, think carefully before voting for One Nation",
+            "commentator": "The Sydney Morning Herald (author not supplied)",
+            "summary": "An opinion piece in the Sydney Morning Herald urges workers to reconsider supporting One Nation, with the writer describing it as \"a profoundly anti-worker party\" and saying it is hard to comprehend the number of Australians who intend to vote for it. The views are the author's own.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "SMH",
+                "url": "https://www.smh.com.au/national/nsw/workers-think-carefully-before-voting-for-one-nation-20261228-p61oww.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": []
+  }
+}
