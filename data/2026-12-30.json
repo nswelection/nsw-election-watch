@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-30",
+  "nStories": 4,
+  "topLine": "A very quiet day in NSW politics in the post-Christmas lull, with no state election, party or parliamentary developments in today's coverage. The main substantive items are housing and planning: Homes NSW has lodged plans for more than 50 social housing units at Warrawong, and a $33 million apartment proposal has been put forward for the Princes Highway at Bulli. The ABC also reports on pressure on the state's domestic violence support services.",
+  "briefing": {
+    "topLine": "A very quiet day in NSW politics in the post-Christmas lull, with no state election, party or parliamentary developments in today's coverage. The main substantive items are housing and planning: Homes NSW has lodged plans for more than 50 social housing units at Warrawong, and a $33 million apartment proposal has been put forward for the Princes Highway at Bulli. The ABC also reports on pressure on the state's domestic violence support services.",
+    "localWatch": "For the Illawarra and South Coast, today's news is about housing supply: a state social housing proposal at Warrawong now sitting with the planning department, and a private apartment proposal on the Princes Highway at Bulli that includes nine affordable homes.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "More than 50 social housing units will be built in Warrawong",
+            "summary": "The South Coast Register reports that Homes NSW has lodged plans for more than 50 social housing units at Warrawong with the state planning department.",
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9414766/more-than-50-social-housing-units-will-be-built-in-warrawong/"
+              }
+            ]
+          },
+          {
+            "headline": "Busy Bulli CBD could be home to dozens of new residents",
+            "summary": "A $33 million proposal for a site on the Princes Highway at Bulli would deliver 35 apartments, of which nine are earmarked as affordable housing, according to the Illawarra Mercury.",
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9414831/plans-for-35-apartments-on-the-princes-highway-in-bulli/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": []
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Lucy left a 'high conflict' partner. Then the service roadblocks emerged",
+            "summary": "The ABC reports on the experience of a woman who left a partner she describes as \"coercive and controlling\" and then faced obstacles obtaining help, in a story the broadcaster says illustrates the strain on NSW domestic violence services.",
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-29/support-services-roadblocks-faced-by-domestic-violence-victim/107339696"
+              }
+            ]
+          },
+          {
+            "headline": "Students to be taught most subjects in 'lost' Indigenous language",
+            "summary": "The ABC reports that from 2027 Gumbaynggirr will be the main language used in kindergarten classrooms at what it describes as the first Indigenous school in New South Wales.",
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": []
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Commentator Crispin Hull examines federal election funding rules that he says would deliver Labor close to $30 million ahead of the 2028 federal election, with a similar amount for the Coalition.",
+        "outlet": "Milton Ulladulla Times",
+        "url": "https://www.ulladullatimes.com.au/story/9414499/labor-and-coalition-to-get-advance-funding-for-2028-election/"
+      },
+      {
+        "text": "The Sydney Morning Herald looks ahead to the obstacles facing Western Australian politics in 2027 on the road to that state's 2029 election.",
+        "outlet": "Sydney Morning Herald",
+        "url": "https://www.smh.com.au/politics/western-australia/the-hurdles-lying-in-wait-for-wa-politics-in-2027-20261230-p61nlc.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      }
+    ]
+  }
+}
