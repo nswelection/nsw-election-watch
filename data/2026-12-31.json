@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-31",
+  "nStories": 10,
+  "topLine": "With the March 13 state election about three months away, candidate nominations are the main story: the Illawarra Mercury reports almost 20 candidates have now nominated across five Illawarra seats, the Greens have named a Kiama candidate, and One Nation has announced three Hunter candidates. In policy, the Daily Telegraph reports Labor has declined to pause regional incinerator plans despite an inquiry's warning, and the ABC reports the government is considering whether to require energy-efficient temperature control in rental homes. Otherwise a quiet holiday-period news day for NSW politics.",
+  "briefing": {
+    "topLine": "With the March 13 state election about three months away, candidate nominations are the main story: the Illawarra Mercury reports almost 20 candidates have now nominated across five Illawarra seats, the Greens have named a Kiama candidate, and One Nation has announced three Hunter candidates. In policy, the Daily Telegraph reports Labor has declined to pause regional incinerator plans despite an inquiry's warning, and the ABC reports the government is considering whether to require energy-efficient temperature control in rental homes. Otherwise a quiet holiday-period news day for NSW politics.",
+    "localWatch": "The Greens have named former Shoalhaven councillor Tonia Gray to contest Kiama on March 13, adding to a field in which almost 20 candidates have nominated across five Illawarra seats. On the far South Coast, the ABC reports Eden is weighing its economic future as a native forest logging ban approaches.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Greens announce former Shoalhaven councillor to contest Kiama in March poll",
+            "summary": "The Greens have selected Tonia Gray, a former Shoalhaven councillor, as their candidate for Kiama at the March 13 state election, the South Coast Register reports. Gray says she wants local voices to be heard in investment decisions.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9408473/greens-name-tonia-gray-as-kiama-candidate-for-state-election/"
+              }
+            ]
+          },
+          {
+            "headline": "The race for a seat in the 2027 NSW election has already started",
+            "summary": "Almost 20 candidates have nominated across five Illawarra seats, according to the Illawarra Mercury's review of the NSW Electoral Commission's list three months out from the election.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9415168/nsw-election-candidates-who-has-nominated-in-the-illawarra/"
+              }
+            ]
+          },
+          {
+            "headline": "Timber town ponders future as logging ban looms",
+            "summary": "The ABC reports that Eden, once known for its woodchip mill and tuna fishing industry, faces an uncertain future with the fishing industry reduced and a ban on native forest logging approaching.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "One Nation announces three more Hunter candidates",
+            "summary": "NSW One Nation has named Emma Mellows, Chris Mason and Chris Fenn to contest three Hunter lower house seats at the next state election, the Newcastle Herald reports.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "Newcastle Herald",
+                "url": "https://www.newcastleherald.com.au/story/9415485/nsw-one-nation-names-three-hunter-state-election-candidates/"
+              }
+            ]
+          },
+          {
+            "headline": "Meet One Nation power woman hoping to steal the Upper Hunter",
+            "summary": "The Daily Telegraph profiles a One Nation candidate contesting the seat of Upper Hunter at the state election.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/meet-one-nation-power-woman-hoping-to-steal-the-upper-hunter/news-story/41178e52eb6e0dd4ec8b3662a260fd57"
+              }
+            ]
+          },
+          {
+            "headline": "One Nation candidate upset over home 'attack' response",
+            "summary": "The South Coast Register reports that a state One Nation leader says police did not contact him directly after they concluded their response to an alleged attack at his home.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9415362/one-nation-candidate-upset-over-home-attack-response/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Rural NSW fury after Labor buries incinerator inquiry 3 days before Christmas",
+            "summary": "The Daily Telegraph reports the NSW Labor government has refused to pause regional incinerator proposals despite an inquiry's warning about Sydney's rubbish being sent to the regions.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/newslocal/wagga/nsw-labor-refuses-regional-incinerator-pause-despite-inquiry-warning-over-sydney-rubbish/news-story/a75746d808839b5fbbc433389d876e61"
+              }
+            ]
+          },
+          {
+            "headline": "Renter's Sydney home too hot to sleep in her own bedroom",
+            "summary": "The ABC reports that rental properties in NSW are not legally required to have an energy-efficient means of temperature control, and that the state government is considering whether to change that.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "ABC News",
+                "url": "https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "Banned in the harbour, booming in the bay: The Sydney postcodes where jet-ski numbers have soared",
+            "summary": "The Sydney Morning Herald reports that more Sydney beaches could be declared no-go zones for jet-skis, following safety concerns raised by local councils, beachgoers and surf lifesavers.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Sydney Morning Herald",
+                "url": "https://www.smh.com.au/national/nsw/banned-in-the-harbour-booming-in-the-bay-the-sydney-postcodes-where-jet-ski-numbers-have-soared-20261230-p61pdv.html"
+              }
+            ]
+          },
+          {
+            "headline": "Townhouses in the way of 'secret' North Wollongong road link",
+            "summary": "Revised plans for a North Wollongong townhouse development respond to Wollongong City Council's concerns about a future road link, flood risk and driveway access, the Illawarra Mercury reports.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9415119/north-wollongong-townhouse-plans-revised-after-council-refusal/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": []
+      }
+    ],
+    "elsewhere": []
+  }
+}
