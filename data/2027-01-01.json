@@ -1,0 +1,119 @@
+{
+  "date": "2027-01-01",
+  "nStories": 7,
+  "topLine": "A quiet New Year's Day in NSW politics, with the main thread being One Nation's push into regional and outer-metropolitan seats: the Sydney Morning Herald reports the party is campaigning against data centres near homes and farmland, while the Daily Telegraph reports Nationals concerns that the push could help Chris Minns, and AAP reports Labor working to hold coal-country voters. In Sydney, the Herald reports two Liberal MPs on the north shore campaigning against Labor's housing policies in their own seats. Locally, the only politically relevant item is the sale of a controversially rezoned site at Kiama.",
+  "briefing": {
+    "topLine": "A quiet New Year's Day in NSW politics, with the main thread being One Nation's push into regional and outer-metropolitan seats: the Sydney Morning Herald reports the party is campaigning against data centres near homes and farmland, while the Daily Telegraph reports Nationals concerns that the push could help Chris Minns, and AAP reports Labor working to hold coal-country voters. In Sydney, the Herald reports two Liberal MPs on the north shore campaigning against Labor's housing policies in their own seats. Locally, the only politically relevant item is the sale of a controversially rezoned site at Kiama.",
+    "localWatch": "The Illawarra Mercury reports that a rezoned 14.26-acre site at 2 Caliope Street, Kiama has been listed for sale amid community backlash, keeping local planning decisions in focus heading into the election year.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Controversially rezoned Kiama site hits the market amid community backlash",
+            "summary": "The Illawarra Mercury reports that a 14.26-acre site at 2 Caliope Street, Kiama has been put up for sale after receiving rezoning approval, a decision the outlet describes as controversial and the subject of community backlash. The Mercury says developers are moving to secure the parcel.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9377760/kiama-rezoned-site-listed-inside-the-2-caliope-st-plans/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "One Nation takes on the AI boom in bid to win over NSW voters",
+            "summary": "The Sydney Morning Herald reports that One Nation is seeking to win NSW votes by opposing data centres built near homes and on prime farmland. The paper says the position is framed around concerns about electricity prices and water use.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Sydney Morning Herald",
+                "url": "https://www.smh.com.au/politics/nsw/one-nation-takes-on-the-ai-boom-in-bid-to-win-over-nsw-voters-20270101-p61pdr.html"
+              }
+            ]
+          },
+          {
+            "headline": "Nationals warn One Nation push could hand Minns a win",
+            "summary": "The Daily Telegraph reports that Nationals figures have warned a One Nation push could assist Chris Minns. Only the headline was available, so no further detail is reported here.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/nationals-warn-one-nation-push-into-hunter-could-hand-chris-minns-majority-government/news-story/12c4e48eb6bbb2ad5ffb5bdc6ad52ded"
+              }
+            ]
+          },
+          {
+            "headline": "Coal battle heats up as One Nation targets key seats",
+            "summary": "As reported by the South Coast Register, Labor is pointing to past regional neglect as it tries to stop voters in coal-producing areas shifting to One Nation, with the party targeting key seats.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9415588/coal-battle-heats-up-as-one-nation-targets-key-seats/"
+              }
+            ]
+          },
+          {
+            "headline": "The north shore Liberals vowing to end NSW Labor’s housing policies",
+            "summary": "The Sydney Morning Herald reports that North Shore MP Felicity Wilson and Willoughby MP Tim James are aligning with their communities against overdevelopment as they seek to retain seats the paper describes as once blue-ribbon.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "The Sydney Morning Herald",
+                "url": "https://www.smh.com.au/politics/nsw/the-north-shore-liberals-vowing-to-end-nsw-labor-s-housing-policies-20261231-p61pd9.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "'The taxis just don't arrive': Cassie's fight for subsidised rideshare services",
+            "summary": "The Illawarra Mercury reports that Wollongong resident Cassie Hassall is backing a Vision Australia campaign to extend the NSW Taxi Transport Subsidy Scheme to rideshare platforms such as Uber.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9404297/wollongong-woman-backs-rideshare-access-to-nsw-taxi-subsidy/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "A healthier, wealthier NSW is my resolution: Sloane",
+            "commentator": "Kellie Sloane",
+            "summary": "The Daily Telegraph carries a New Year opinion piece attributed to Kellie Sloane setting out a resolution for a healthier and wealthier NSW. The article text was not available beyond the headline.",
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/opinion/kellie-sloane-a-healthier-wealthier-nsw-is-my-new-years-resolution/news-story/cdd34194e8063cc2cc01a8b5c0b45767"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "A new federal political funding regime takes effect following a deal between the major parties, which the report says minor players have criticised.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9415531/new-era-begins-for-australian-political-funding/"
+      }
+    ]
+  }
+}
