@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-02",
+  "nStories": 6,
+  "topLine": "A quiet New Year's start to the NSW political year, dominated by positioning rather than decisions. The Australian reports NSW Liberal colleagues expect Kellie Sloane to keep the leadership even in defeat amid a One Nation surge, while the Guardian reports One Nation's NSW leader is opposing datacentre development. On the South Coast, the Australian Financial Review reports a dispute at Culburra Beach over whether long-assumed public beach access ways could become private land.",
+  "briefing": {
+    "topLine": "A quiet New Year's start to the NSW political year, dominated by positioning rather than decisions. The Australian reports NSW Liberal colleagues expect Kellie Sloane to keep the leadership even in defeat amid a One Nation surge, while the Guardian reports One Nation's NSW leader is opposing datacentre development. On the South Coast, the Australian Financial Review reports a dispute at Culburra Beach over whether long-assumed public beach access ways could become private land.",
+    "localWatch": "The main regional item is the Culburra Beach land dispute in the Shoalhaven, where the AFR reports a council deal could turn access ways locals have treated as public for a century into private lots. Nothing else in today's local coverage bears on the Kiama or South Coast seats.",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": [
+          {
+            "headline": "Century-old legal blunder sparks land war in idyllic NSW beach town",
+            "summary": "The Australian Financial Review reports a dispute at Culburra Beach over streets that residents have assumed were public for about a century. According to the AFR, a council deal has raised the prospect of beach access ways becoming private lots, with the paper tracing the issue to a legal error made roughly 100 years ago.",
+            "tags": [
+              "INTEGRITY"
+            ],
+            "links": [
+              {
+                "outlet": "AFR",
+                "url": "https://www.afr.com/property/residential/century-old-legal-blunder-sparks-land-war-in-idyllic-nsw-beach-town-20270102-p61p2r"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "Sloane favoured to keep leadership even if Liberals lose",
+            "summary": "The Australian reports that NSW Liberals are backing Kellie Sloane to remain leader even if the party loses the election, in a contest the paper frames as being affected by a One Nation surge. No further detail was available in the supplied text.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Australian",
+                "url": "https://www.theaustralian.com.au/nation/nsw-liberals-back-kellie-sloane-to-survive-election-loss-amid-one-nation-surge/news-story/3b5f89729b8a445e1067eb8892a71a9a"
+              }
+            ]
+          },
+          {
+            "headline": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+            "summary": "The Guardian reports that One Nation's NSW leader is campaigning against datacentre development, a position the outlet says could place him at odds with mining figure Gina Rinehart. No further detail was supplied beyond the headline.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Can't keep track of all the skyscrapers planned for the city? We can help",
+            "summary": "The Illawarra Mercury has compiled a roundup of 16 housing developments proposed in and around Wollongong during 2026. The Mercury reports that NSW planning changes have prompted a wave of taller apartment proposals in the area.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9380861/wollongong-apartment-developments-16-projects-from-2026/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": []
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "Hildebrand: Why only Albo can stop Minns losing",
+            "commentator": "Joe Hildebrand (The Daily Telegraph)",
+            "summary": "Writing in the Daily Telegraph, Joe Hildebrand argues that Anthony Albanese faces heavy pressure to address cost-of-living pressures in order to shore up NSW Labor's position under Chris Minns. The column was not accessible beyond its headline in the supplied text.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/opinion/joe-hildebrand-anthony-albanese-faces-immense-pressure-to-fix-cost-of-living-to-save-nsw-labor/news-story/6351ed143420dbc0d17582ee10ad4118"
+              }
+            ]
+          },
+          {
+            "headline": "Pauline Hanson has released an AI-generated story of her life. What does it say about One Nation’s pitch to voters?",
+            "commentator": "The Guardian",
+            "summary": "The Guardian examines an AI-generated account of Pauline Hanson's life, titled The Quiet One, and what it suggests about how One Nation presents itself to voters. In the Guardian's assessment, the production offers an idealised version of Hanson's rise as a champion of neglected \"battlers\" and softens the sharper edges of her policies and rhetoric.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "The Guardian",
+                "url": "https://www.theguardian.com/australia-news/2027/jan/02/pauline-hanson-has-released-an-ai-generated-story-of-her-life-what-does-it-say-about-one-nations-pitch-to-voters-ntwnfb"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "In the Herald, a writer who says he voted for Jess Wilson's Liberals and has spent time in prison argues that \"adult crime, adult time\" slogans do not deliver what their backers expect — a youth justice debate running in other states that NSW parties may also face.",
+        "outlet": "SMH.com.au",
+        "url": "https://www.smh.com.au/national/adult-crime-adult-time-sounds-clever-it-isn-t-as-my-time-behind-bars-shows-20270102-p61p2i.html"
+      }
+    ]
+  }
+}
