@@ -1,0 +1,91 @@
+{
+  "date": "2027-01-03",
+  "nStories": 4,
+  "topLine": "A quiet day for NSW state politics, with no major campaign or government announcements in the past 24 hours. The Daily Telegraph reports One Nation has pledged to abolish the state's planning commission as the contest in Dubbo sharpens, while the Sydney Morning Herald's editorial column presses the government over a delayed decision on e-bike age limits. Coverage otherwise is dominated by local incidents, property and sport.",
+  "briefing": {
+    "topLine": "A quiet day for NSW state politics, with no major campaign or government announcements in the past 24 hours. The Daily Telegraph reports One Nation has pledged to abolish the state's planning commission as the contest in Dubbo sharpens, while the Sydney Morning Herald's editorial column presses the government over a delayed decision on e-bike age limits. Coverage otherwise is dominated by local incidents, property and sport.",
+    "localWatch": "",
+    "sections": [
+      {
+        "title": "Kiama & South Coast",
+        "stories": []
+      },
+      {
+        "title": "Election & Campaign",
+        "stories": [
+          {
+            "headline": "‘Thank God for fossil fuels’ as One Nation vows planning purge",
+            "summary": "The Daily Telegraph reports that One Nation has pledged to abolish the state's planning commission as the election race heats up in Dubbo. Only the outlet's headline and summary line were available for this item.",
+            "tags": [
+              "CANDIDATES"
+            ],
+            "links": [
+              {
+                "outlet": "The Daily Telegraph",
+                "url": "https://www.dailytelegraph.com.au/news/nsw/the-sauce-one-nation-pledges-to-abolish-planning-commission-as-election-race-heats-up-in-dubbo/news-story/dd1893f00620e1dce8acd6ff160d5337"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Government & Policy",
+        "stories": [
+          {
+            "headline": "Charging ahead: debate over future of electric car fee",
+            "summary": "The South Coast Register reports on renewed debate about charging electric vehicle drivers a road-user levy, noting that Victoria's version of the charge was overruled and that NSW has paused its own. Researchers quoted in the piece suggest Australians could accept a road-user levy.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "South Coast Register",
+                "url": "https://www.southcoastregister.com.au/story/9416275/charging-ahead-debate-over-future-of-electric-car-fee/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Integrity & Local Government",
+        "stories": [
+          {
+            "headline": "This CBD car park is sorely needed, residents tell city council",
+            "summary": "The Illawarra Mercury reports Wollongong City Council is weighing the sale of its 195-space Rawson Street car park, with residents telling the council the parking is needed. The outlet says plans for the CBD site involve housing, childcare and aged care services.",
+            "tags": [],
+            "links": [
+              {
+                "outlet": "Illawarra Mercury",
+                "url": "https://www.illawarramercury.com.au/story/9373110/wollongong-council-considers-sale-of-rawson-street-car-park/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Analysis & Commentary",
+        "stories": [
+          {
+            "headline": "The NSW government must act swiftly on e-bike safety",
+            "commentator": "Sydney Morning Herald (editorial)",
+            "summary": "The Sydney Morning Herald argues the NSW government should move quickly on e-bike safety, saying it is hard to understand why a decision on an age limit for e-bikes is being deferred. The piece is the outlet's opinion, not a government statement.",
+            "tags": [
+              "OPINION"
+            ],
+            "links": [
+              {
+                "outlet": "Sydney Morning Herald",
+                "url": "https://www.smh.com.au/national/nsw/the-nsw-government-must-act-swiftly-on-e-bike-safety-20270103-p61pnq.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elsewhere": [
+      {
+        "text": "Federally, Jack Waterford argues Anthony Albanese could rebuild trust with struggling voters by listening to their concerns and showing how consultation actually changes policy.",
+        "outlet": "South Coast Register",
+        "url": "https://www.southcoastregister.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough/"
+      }
+    ]
+  }
+}
